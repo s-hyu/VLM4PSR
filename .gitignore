@@ -1,0 +1,17 @@
+# env/cache
+.venv/
+.hf_cache/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+# large image data (do not upload)
+psr_v2/cropped_images/images/
+psr_v2/cropped_images/train_images/
+psr_v2/cropped_images/validate_images/
+psr_v2/cropped_images/evaluate_images/
+psr_v2/cropped_images/halves/
+psr_v2/full_images/images/
+psr_data-master/psr_data/data/
+
+runs/

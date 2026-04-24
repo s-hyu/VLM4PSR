@@ -1,0 +1,7 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "device": "cuda",
+  "count": 1096,
+  "image_dir": "/home/yuhu100/\u6587\u6863/VLM Recognition/Project_VLM_for_PSR/psr_v2/cropped_images/images",
+  "output": "/home/yuhu100/\u6587\u6863/VLM Recognition/Project_VLM_for_PSR/VLM_scripts/RAG/images_embedings.npz"
+}

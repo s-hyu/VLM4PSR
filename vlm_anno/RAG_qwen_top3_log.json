@@ -1,0 +1,6033 @@
+[
+  {
+    "image_id": "2019-05-14_FeP_Huawei_01_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_095_crop_01",
+      "2019-10-15_FeP_HSCL_087_crop_01",
+      "2019-10-15_FeP_H701L_081_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_095_crop_01",
+        "score": 0.9700685143470764,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_087_crop_01",
+        "score": 0.9656320810317993,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_081_crop_01",
+        "score": 0.9644168615341187,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_02_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_098_crop_01",
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_HSCL_087_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_098_crop_01",
+        "score": 0.9649441838264465,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9630659222602844,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_087_crop_01",
+        "score": 0.9605075120925903,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_03_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_095_crop_01",
+      "2019-10-15_FeP_HSCL_089_crop_01",
+      "2019-10-15_FeP_HSCL_107_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_095_crop_01",
+        "score": 0.9724722504615784,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_089_crop_01",
+        "score": 0.9695286750793457,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_107_crop_01",
+        "score": 0.9677636623382568,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_04_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_05_crop_01",
+      "2019-10-15_FeP_HSCL_095_crop_01",
+      "2019-10-15_FeP_HSCL_093_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_05_crop_01",
+        "score": 0.9511212110519409,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_095_crop_01",
+        "score": 0.9504293203353882,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_093_crop_01",
+        "score": 0.9487470388412476,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_121_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_130_crop_01",
+      "2019-05-14_FeP_Huawei_119_crop_01",
+      "2019-05-14_FeP_Huawei_137_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_130_crop_01",
+        "score": 0.9704598188400269,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_119_crop_01",
+        "score": 0.9636231660842896,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_137_crop_01",
+        "score": 0.9600586891174316,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_121_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_134_crop_01",
+      "2019-10-15_FeP_HSCL_129_crop_01",
+      "2019-10-15_FeP_HSCL_138_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_134_crop_01",
+        "score": 0.9666875004768372,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_129_crop_01",
+        "score": 0.9590872526168823,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_138_crop_01",
+        "score": 0.959074079990387,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_122_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_130_crop_01",
+      "2019-05-14_FeP_Huawei_131_crop_01",
+      "2019-05-14_FeP_Huawei_129_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_130_crop_01",
+        "score": 0.9633102416992188,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_131_crop_01",
+        "score": 0.9541999101638794,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_129_crop_01",
+        "score": 0.9541463851928711,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_122_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_138_crop_01",
+      "2019-05-14_FeP_Huawei_132_crop_01",
+      "2019-10-15_FeP_HSCL_129_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_138_crop_01",
+        "score": 0.9628776907920837,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_132_crop_01",
+        "score": 0.9626520872116089,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_129_crop_01",
+        "score": 0.9616605043411255,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_123_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_131_crop_01",
+      "2019-05-14_FeP_Huawei_130_crop_01",
+      "2019-05-14_FeP_Huawei_119_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_131_crop_01",
+        "score": 0.9670186042785645,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_130_crop_01",
+        "score": 0.9656304717063904,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_119_crop_01",
+        "score": 0.9627072215080261,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_124_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_130_crop_01",
+      "2019-05-14_FeP_Huawei_131_crop_01",
+      "2019-05-14_FeP_Huawei_129_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_130_crop_01",
+        "score": 0.97368323802948,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_131_crop_01",
+        "score": 0.9728682637214661,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_129_crop_01",
+        "score": 0.968696653842926,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_125_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_133_crop_01",
+      "2019-05-14_FeP_Huawei_134_crop_01",
+      "2019-05-14_FeP_Huawei_117_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_133_crop_01",
+        "score": 0.9656496047973633,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_134_crop_01",
+        "score": 0.9610012769699097,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_117_crop_01",
+        "score": 0.959055483341217,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_126_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_133_crop_01",
+      "2019-05-14_FeP_Huawei_134_crop_01",
+      "2019-05-14_FeP_Huawei_132_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_133_crop_01",
+        "score": 0.9695532917976379,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_134_crop_01",
+        "score": 0.9617931246757507,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_132_crop_01",
+        "score": 0.9614091515541077,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_127_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_115_crop_01",
+      "2019-05-14_FeP_Huawei_116_crop_01",
+      "2019-05-14_FeP_S8_163_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_115_crop_01",
+        "score": 0.9668735861778259,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_116_crop_01",
+        "score": 0.9659942388534546,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_163_crop_01",
+        "score": 0.965233564376831,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_128_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_138_crop_01",
+      "2019-05-14_FeP_Huawei_116_crop_01",
+      "2019-05-14_FeP_Huawei_115_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_138_crop_01",
+        "score": 0.9621673822402954,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_116_crop_01",
+        "score": 0.9567400217056274,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_115_crop_01",
+        "score": 0.9538992643356323,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_18_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_225_crop_01",
+      "2019-05-14_FeP_S5_223_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_225_crop_01",
+        "score": 0.9575852751731873,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_223_crop_01",
+        "score": 0.9529878497123718,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9524452686309814,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_19_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_225_crop_01",
+      "2019-10-15_FeP_HSCL_087_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_225_crop_01",
+        "score": 0.9617817401885986,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_087_crop_01",
+        "score": 0.9604083299636841,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9583691954612732,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_20_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_223_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-10-15_FeP_HSCL_088_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_223_crop_01",
+        "score": 0.955321729183197,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9547752141952515,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_088_crop_01",
+        "score": 0.9507266283035278,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_28_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_21_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-05-14_FeP_S5_246_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_21_crop_01",
+        "score": 0.962600588798523,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9613524079322815,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_246_crop_01",
+        "score": 0.960364818572998,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_29_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_087_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-10-15_FeP_HSCL_093_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_087_crop_01",
+        "score": 0.9619482755661011,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9597942233085632,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_093_crop_01",
+        "score": 0.9592546224594116,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_30_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_21_crop_01",
+      "2019-10-15_FeP_HSCL_087_crop_01",
+      "20180723_093526_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_21_crop_01",
+        "score": 0.9595892429351807,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_087_crop_01",
+        "score": 0.9557188749313354,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "20180723_093526_crop_01",
+        "score": 0.9517444372177124,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_92_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_141_crop_01",
+      "2019-05-14_FeP_Huawei_140_crop_01",
+      "2019-05-14_FeP_Huawei_113_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_141_crop_01",
+        "score": 0.9737374186515808,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_140_crop_01",
+        "score": 0.9673660397529602,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_113_crop_01",
+        "score": 0.9672995209693909,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_93_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_141_crop_01",
+      "2019-05-14_FeP_Huawei_139_crop_01",
+      "2019-05-14_FeP_Huawei_140_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_141_crop_01",
+        "score": 0.9576779007911682,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_139_crop_01",
+        "score": 0.9568958878517151,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_140_crop_01",
+        "score": 0.9537750482559204,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_94_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_169_crop_01",
+      "2019-05-14_FeP_S5_167_crop_01",
+      "2019-05-14_FeP_S5_178_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_169_crop_01",
+        "score": 0.9595165252685547,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_167_crop_01",
+        "score": 0.9579841494560242,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_178_crop_01",
+        "score": 0.9575313329696655,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_95_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_139_crop_01",
+      "2019-05-14_FeP_Huawei_138_crop_01",
+      "2019-05-14_FeP_S8_190_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_139_crop_01",
+        "score": 0.9628790616989136,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_138_crop_01",
+        "score": 0.9603198766708374,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_190_crop_01",
+        "score": 0.9540698528289795,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_96_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_132_crop_01",
+      "2019-05-14_FeP_Huawei_139_crop_01",
+      "2019-05-14_FeP_Huawei_138_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_132_crop_01",
+        "score": 0.9669432044029236,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_139_crop_01",
+        "score": 0.9668229222297668,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_138_crop_01",
+        "score": 0.9641789197921753,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_97_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_132_crop_01",
+      "2019-05-14_FeP_Huawei_139_crop_01",
+      "2019-05-14_FeP_Huawei_113_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_132_crop_01",
+        "score": 0.961380660533905,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_139_crop_01",
+        "score": 0.9607268571853638,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_113_crop_01",
+        "score": 0.9605934619903564,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_01_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-05-14_FeP_S5_225_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9738849401473999,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.968253493309021,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_225_crop_01",
+        "score": 0.9672653079032898,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_02_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9758179783821106,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9727838635444641,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9706374406814575,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_03_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9733474254608154,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9696284532546997,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9644269943237305,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_100_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_57_crop_01",
+      "2019-10-15_FeP_H701L_026_crop_01",
+      "2019-10-15_FeP_S8_017_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_57_crop_01",
+        "score": 0.9549841284751892,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_026_crop_01",
+        "score": 0.9502826929092407,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_017_crop_01",
+        "score": 0.9471902847290039,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_101_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_028_crop_01",
+      "2019-10-15_FeP_H701L_031_crop_01",
+      "2019-10-15_FeP_H701L_032_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.9723340272903442,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_031_crop_01",
+        "score": 0.9691290855407715,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_032_crop_01",
+        "score": 0.9653238654136658,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_161_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_239_crop_01",
+      "2019-05-14_FeP_S5_188_crop_01",
+      "2019-05-14_FeP_S5_186_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_239_crop_01",
+        "score": 0.9681030511856079,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_188_crop_01",
+        "score": 0.9640005826950073,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_186_crop_01",
+        "score": 0.9638843536376953,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_163_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_228_crop_01",
+      "2019-05-14_FeP_S5_239_crop_01",
+      "2019-05-14_FeP_S5_219_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_228_crop_01",
+        "score": 0.965241014957428,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_239_crop_01",
+        "score": 0.9596078395843506,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_219_crop_01",
+        "score": 0.9579307436943054,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_164_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_228_crop_01",
+      "2019-05-14_FeP_S5_167_crop_01",
+      "2019-10-15_FeP_HSCL_064_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_228_crop_01",
+        "score": 0.9608098268508911,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_167_crop_01",
+        "score": 0.9567144513130188,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_064_crop_01",
+        "score": 0.95316481590271,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_165_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_178_crop_01",
+      "2019-05-14_FeP_S5_179_crop_01",
+      "2019-05-14_FeP_S5_177_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_178_crop_01",
+        "score": 0.9485440850257874,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_179_crop_01",
+        "score": 0.9484373927116394,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_177_crop_01",
+        "score": 0.9387420415878296,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_194_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-05-14_FeP_S5_219_crop_01",
+      "2019-05-14_FeP_S8_265_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9634976387023926,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_219_crop_01",
+        "score": 0.9604719281196594,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_265_crop_01",
+        "score": 0.9592334032058716,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_194_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_227_crop_01",
+      "2019-10-15_FeP_H701L_066_crop_02",
+      "2019-10-15_FeP_H701L_068_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_227_crop_01",
+        "score": 0.9662999510765076,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_066_crop_02",
+        "score": 0.9615392088890076,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_068_crop_02",
+        "score": 0.9605715870857239,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_195_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_246_crop_01",
+      "2019-05-14_FeP_S5_214_crop_01",
+      "2019-05-14_FeP_S5_213_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_246_crop_01",
+        "score": 0.97004634141922,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_214_crop_01",
+        "score": 0.9694682359695435,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9675660133361816,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_195_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_214_crop_01",
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-10-15_FeP_S8_115_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_214_crop_01",
+        "score": 0.9644288420677185,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.963455319404602,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_115_crop_01",
+        "score": 0.9607188701629639,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_196_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-05-14_FeP_S5_219_crop_01",
+      "2019-05-14_FeP_S5_214_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9767059087753296,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_219_crop_01",
+        "score": 0.9731940627098083,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_214_crop_01",
+        "score": 0.9731246829032898,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_196_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_068_crop_02",
+      "2019-10-15_FeP_S8_226_crop_03",
+      "2019-05-14_FeP_S5_107_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_068_crop_02",
+        "score": 0.9583443999290466,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_226_crop_03",
+        "score": 0.9554275274276733,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_107_crop_02",
+        "score": 0.9540148973464966,
+        "structure": [
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_197_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_227_crop_01",
+      "2019-10-15_FeP_S8_226_crop_03",
+      "2019-10-15_FeP_H701L_068_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_227_crop_01",
+        "score": 0.961001992225647,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_226_crop_03",
+        "score": 0.9568246603012085,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_068_crop_02",
+        "score": 0.9567914605140686,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_202_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-05-14_FeP_S5_214_crop_01",
+      "2019-05-14_FeP_S5_211_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9691701531410217,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_214_crop_01",
+        "score": 0.9651869535446167,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_211_crop_01",
+        "score": 0.9642714262008667,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_202_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-05-14_FeP_S5_249_crop_01",
+      "2019-10-15_FeP_H701L_068_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9630534648895264,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_249_crop_01",
+        "score": 0.9614015221595764,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_068_crop_02",
+        "score": 0.9589094519615173,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_203_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-10-15_FeP_H701L_066_crop_02",
+      "2019-05-14_FeP_S8_216_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9690464735031128,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_066_crop_02",
+        "score": 0.9669854640960693,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_216_crop_01",
+        "score": 0.9655802249908447,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_64_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-05-14_FeP_S5_223_crop_01",
+      "2019-10-15_FeP_H701L_041_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9428210854530334,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_223_crop_01",
+        "score": 0.9396098852157593,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_041_crop_01",
+        "score": 0.9381868839263916,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_69_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-05-14_FeP_S5_223_crop_01",
+      "2019-05-14_FeP_S5_246_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9504401683807373,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_223_crop_01",
+        "score": 0.949371337890625,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_246_crop_01",
+        "score": 0.9474779367446899,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_70_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_21_crop_01",
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "20180723_093526_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_21_crop_01",
+        "score": 0.9631492495536804,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9587541818618774,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "20180723_093526_crop_01",
+        "score": 0.9554873108863831,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_72_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_246_crop_01",
+      "2019-05-14_FeP_S5_249_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_246_crop_01",
+        "score": 0.9538677334785461,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_249_crop_01",
+        "score": 0.9500352144241333,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9498342275619507,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_83_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_026_crop_01",
+      "2019-10-15_FeP_H701L_028_crop_01",
+      "2019-10-15_FeP_H701L_027_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_026_crop_01",
+        "score": 0.9612987637519836,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.9583114385604858,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_027_crop_01",
+        "score": 0.9579172730445862,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_84_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_046_crop_01",
+      "2019-10-15_FeP_H701L_031_crop_01",
+      "2019-10-15_FeP_H701L_032_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_046_crop_01",
+        "score": 0.9780037999153137,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_031_crop_01",
+        "score": 0.9751307368278503,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_032_crop_01",
+        "score": 0.9746972918510437,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_85_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_045_crop_01",
+      "2019-10-15_FeP_HSCL_046_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_045_crop_01",
+        "score": 0.9755269885063171,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_046_crop_01",
+        "score": 0.9744871258735657,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9710966944694519,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_86_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_045_crop_01",
+      "2019-05-14_FeP_S8_62_crop_01",
+      "2019-05-14_FeP_Huawei_41_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_045_crop_01",
+        "score": 0.9646775126457214,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_62_crop_01",
+        "score": 0.9645860195159912,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.963769793510437,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_94_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-05-14_FeP_Huawei_38_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9622893333435059,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9576071500778198,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9557221531867981,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_95_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_026_crop_01",
+      "2019-10-15_FeP_H701L_027_crop_01",
+      "2019-10-15_FeP_S8_017_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_026_crop_01",
+        "score": 0.9599368572235107,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_027_crop_01",
+        "score": 0.9597527384757996,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_017_crop_01",
+        "score": 0.9584048390388489,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_96_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_027_crop_01",
+      "2019-10-15_FeP_H701L_026_crop_01",
+      "2019-10-15_FeP_S8_163_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_027_crop_01",
+        "score": 0.9598865509033203,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_026_crop_01",
+        "score": 0.9596226215362549,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_163_crop_01",
+        "score": 0.9540200233459473,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_97_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_163_crop_01",
+      "2019-10-15_FeP_S8_161_crop_01",
+      "2019-05-14_FeP_S8_62_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_163_crop_01",
+        "score": 0.9750882983207703,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_161_crop_01",
+        "score": 0.964411735534668,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_62_crop_01",
+        "score": 0.9595034718513489,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_98_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_049_crop_01",
+      "2019-10-15_FeP_H701L_028_crop_01",
+      "2019-10-15_FeP_H701L_034_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9656350612640381,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.9654743671417236,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_034_crop_01",
+        "score": 0.9644664525985718,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_01_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-10-15_FeP_S8_086_crop_01",
+      "2019-10-15_FeP_S8_083_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9771338701248169,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_086_crop_01",
+        "score": 0.9725224375724792,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9722781181335449,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_02_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_085_crop_01",
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_S8_084_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_085_crop_01",
+        "score": 0.9731422662734985,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9685623645782471,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_084_crop_01",
+        "score": 0.9651946425437927,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_03_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_108_crop_01",
+      "2019-10-15_FeP_S8_085_crop_01",
+      "2019-10-15_FeP_S8_087_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_108_crop_01",
+        "score": 0.9672718048095703,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_085_crop_01",
+        "score": 0.9659608006477356,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_087_crop_01",
+        "score": 0.9650769829750061,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_04_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_S8_091_crop_01",
+      "2019-10-15_FeP_H701L_055_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9627320766448975,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_091_crop_01",
+        "score": 0.9616804122924805,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.958821713924408,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_05_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.967278242111206,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9656328558921814,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9631953835487366,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_07_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_055_crop_01",
+      "20180723_093526_crop_01",
+      "2019-10-15_FeP_S8_086_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9718961715698242,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "20180723_093526_crop_01",
+        "score": 0.9688906669616699,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_086_crop_01",
+        "score": 0.9680426120758057,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_137_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_128_crop_01",
+      "2019-05-14_FeP_S8_129_crop_01",
+      "2019-05-14_FeP_S8_212_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_128_crop_01",
+        "score": 0.9718737006187439,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_129_crop_01",
+        "score": 0.9717613458633423,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_212_crop_01",
+        "score": 0.9715782999992371,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_138_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_130_crop_01",
+      "2019-05-14_FeP_S8_129_crop_01",
+      "2019-05-14_FeP_S8_212_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_130_crop_01",
+        "score": 0.9715467095375061,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_129_crop_01",
+        "score": 0.9712854027748108,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_212_crop_01",
+        "score": 0.9679097533226013,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_139_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_214_crop_01",
+      "2019-05-14_FeP_S5_167_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_214_crop_01",
+        "score": 0.9677977561950684,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_167_crop_01",
+        "score": 0.9640790820121765,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.9630582332611084,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_140_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_217_crop_01",
+      "2019-05-14_FeP_S8_128_crop_01",
+      "2019-05-14_FeP_S8_129_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.9735074043273926,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_128_crop_01",
+        "score": 0.9729483127593994,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_129_crop_01",
+        "score": 0.9716528654098511,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_141_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_203_crop_01",
+      "2019-05-14_FeP_S8_211_crop_01",
+      "2019-05-14_FeP_S8_190_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_203_crop_01",
+        "score": 0.9732142090797424,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_211_crop_01",
+        "score": 0.9728784561157227,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_190_crop_01",
+        "score": 0.9700942039489746,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_142_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_203_crop_01",
+      "2019-05-14_FeP_S8_202_crop_01",
+      "2019-05-14_FeP_S8_219_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_203_crop_01",
+        "score": 0.9701930284500122,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_202_crop_01",
+        "score": 0.9695866703987122,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_219_crop_01",
+        "score": 0.9675464630126953,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_143_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_203_crop_01",
+      "2019-05-14_FeP_S8_164_crop_01",
+      "2019-05-14_FeP_S8_214_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_203_crop_01",
+        "score": 0.974833607673645,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_164_crop_01",
+        "score": 0.9723891615867615,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_214_crop_01",
+        "score": 0.9703333377838135,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_144_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_214_crop_01",
+      "2019-05-14_FeP_S8_216_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_214_crop_01",
+        "score": 0.9748047590255737,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_216_crop_01",
+        "score": 0.9709197282791138,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.970910906791687,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_181_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_213_crop_01",
+      "2019-05-14_FeP_S5_211_crop_01",
+      "2019-05-14_FeP_S5_214_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_213_crop_01",
+        "score": 0.9691656231880188,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_211_crop_01",
+        "score": 0.966943085193634,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_214_crop_01",
+        "score": 0.9636298418045044,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_181_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_202_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01",
+      "2019-05-14_FeP_S8_203_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_202_crop_01",
+        "score": 0.963222324848175,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.9625848531723022,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_203_crop_01",
+        "score": 0.9609140157699585,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_182_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_183_crop_01",
+      "2019-10-15_FeP_S8_180_crop_01",
+      "2019-10-15_FeP_S8_153_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_183_crop_01",
+        "score": 0.9614277482032776,
+        "structure": [
+          4,
+          2,
+          2
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_180_crop_01",
+        "score": 0.9612144231796265,
+        "structure": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_153_crop_02",
+        "score": 0.9557603001594543,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_183_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_199_crop_01",
+      "2019-05-14_FeP_S8_236_crop_01",
+      "2019-05-14_FeP_S8_265_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_199_crop_01",
+        "score": 0.9751818180084229,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_236_crop_01",
+        "score": 0.9698584675788879,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_265_crop_01",
+        "score": 0.9697412252426147,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_183_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_249_crop_01",
+      "2019-05-14_FeP_S5_227_crop_01",
+      "2019-05-14_FeP_S8_226_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_249_crop_01",
+        "score": 0.9682724475860596,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_227_crop_01",
+        "score": 0.9663588404655457,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_226_crop_01",
+        "score": 0.9647490978240967,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_184_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_265_crop_01",
+      "2019-05-14_FeP_S8_199_crop_01",
+      "2019-05-14_FeP_S8_207_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_265_crop_01",
+        "score": 0.9719135165214539,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_199_crop_01",
+        "score": 0.9679193496704102,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_207_crop_01",
+        "score": 0.9607336521148682,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_184_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_180_crop_01",
+      "2019-05-14_FeP_S8_202_crop_01",
+      "2019-05-14_FeP_S8_211_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_180_crop_01",
+        "score": 0.962975025177002,
+        "structure": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_202_crop_01",
+        "score": 0.9594183564186096,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_211_crop_01",
+        "score": 0.9579727649688721,
+        "structure": [
+          4,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_185_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_265_crop_01",
+      "2019-05-14_FeP_S5_227_crop_01",
+      "2019-05-14_FeP_S8_199_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_265_crop_01",
+        "score": 0.9729434251785278,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_227_crop_01",
+        "score": 0.9676084518432617,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_199_crop_01",
+        "score": 0.9664772748947144,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_185_crop_02",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_162_crop_01",
+      "2019-05-14_FeP_S8_202_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_162_crop_01",
+        "score": 0.9647625684738159,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_202_crop_01",
+        "score": 0.9634711742401123,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.9630576372146606,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_186_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_199_crop_01",
+      "2019-05-14_FeP_S8_171_crop_01",
+      "2019-05-14_FeP_S8_201_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_199_crop_01",
+        "score": 0.9292430877685547,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_171_crop_01",
+        "score": 0.9228938817977905,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_201_crop_01",
+        "score": 0.9224880933761597,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_186_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_068_crop_02",
+      "2019-05-14_FeP_S5_227_crop_01",
+      "2019-05-14_FeP_S8_34_crop_02"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_068_crop_02",
+        "score": 0.956240177154541,
+        "structure": [
+          4,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_227_crop_01",
+        "score": 0.9544352293014526,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_34_crop_02",
+        "score": 0.9522354602813721,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_187_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_192_crop_01",
+      "2019-05-14_FeP_S8_265_crop_01",
+      "2019-05-14_FeP_S8_193_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_192_crop_01",
+        "score": 0.9731045961380005,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_265_crop_01",
+        "score": 0.970923662185669,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_193_crop_01",
+        "score": 0.9704229235649109,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_188_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_199_crop_01",
+      "2019-05-14_FeP_S8_198_crop_01",
+      "2019-05-14_FeP_S8_236_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_199_crop_01",
+        "score": 0.965619683265686,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_198_crop_01",
+        "score": 0.9608458280563354,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_236_crop_01",
+        "score": 0.9584253430366516,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_26_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_087_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-10-15_FeP_H701L_042_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_087_crop_01",
+        "score": 0.9556057453155518,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9539564847946167,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_042_crop_01",
+        "score": 0.953697144985199,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_27_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-10-15_FeP_H701L_042_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9537976980209351,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_042_crop_01",
+        "score": 0.9533562660217285,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9527610540390015,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_28_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-10-15_FeP_S8_083_crop_01",
+      "2019-10-15_FeP_H701L_055_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9549633264541626,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_083_crop_01",
+        "score": 0.9512953162193298,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_055_crop_01",
+        "score": 0.9499194622039795,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_38_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-05-14_FeP_S8_225_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9534989595413208,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_225_crop_01",
+        "score": 0.952484130859375,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.9521304965019226,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_39_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-05-14_FeP_S8_225_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9595502614974976,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_225_crop_01",
+        "score": 0.9563272595405579,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.955164909362793,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_40_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_249_crop_01",
+      "2019-05-14_FeP_S8_11_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_249_crop_01",
+        "score": 0.9459860324859619,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_11_crop_01",
+        "score": 0.9447761178016663,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.942876398563385,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_41_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_246_crop_01",
+      "2019-05-14_FeP_S5_224_crop_01",
+      "2019-10-15_FeP_H701L_042_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_246_crop_01",
+        "score": 0.9489848017692566,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S5_224_crop_01",
+        "score": 0.9489497542381287,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_042_crop_01",
+        "score": 0.9469996690750122,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_42_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S5_249_crop_01",
+      "2019-05-14_FeP_S8_216_crop_01",
+      "2019-05-14_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S5_249_crop_01",
+        "score": 0.9524485468864441,
+        "structure": [
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_216_crop_01",
+        "score": 0.943572461605072,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_217_crop_01",
+        "score": 0.941493034362793,
+        "structure": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_005_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_036_crop_01",
+      "2019-10-15_FeP_S8_059_crop_01",
+      "2019-10-15_FeP_S8_195_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_036_crop_01",
+        "score": 0.9537150859832764,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_059_crop_01",
+        "score": 0.9462701082229614,
+        "structure": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_195_crop_01",
+        "score": 0.9446585178375244,
+        "structure": [
+          2,
+          2,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_006_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_013_crop_01",
+      "2019-10-15_FeP_HSCL_019_crop_01",
+      "2019-10-15_FeP_HSCL_015_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_013_crop_01",
+        "score": 0.929885983467102,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_019_crop_01",
+        "score": 0.9255635142326355,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_015_crop_01",
+        "score": 0.9248859882354736,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_010_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_011_crop_01",
+      "2019-10-15_FeP_H701L_012_crop_01",
+      "2019-10-15_FeP_H701L_010_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_011_crop_01",
+        "score": 0.9364452362060547,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_012_crop_01",
+        "score": 0.9343550205230713,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_010_crop_01",
+        "score": 0.9332901239395142,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_010_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_042_crop_01",
+      "2019-10-15_FeP_HSCL_028_crop_01",
+      "2019-10-15_FeP_HSCL_040_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_042_crop_01",
+        "score": 0.9497250318527222,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_028_crop_01",
+        "score": 0.9487562775611877,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_040_crop_01",
+        "score": 0.9467076063156128,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_011_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_010_crop_01",
+      "2019-10-15_FeP_H701L_006_crop_01",
+      "2019-10-15_FeP_H701L_012_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_010_crop_01",
+        "score": 0.9243047833442688,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_006_crop_01",
+        "score": 0.9215279817581177,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_012_crop_01",
+        "score": 0.9213083982467651,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_011_crop_02",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_009_crop_01",
+      "2019-10-15_FeP_H701L_012_crop_01",
+      "2019-10-15_FeP_S8_012_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_009_crop_01",
+        "score": 0.927106499671936,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_012_crop_01",
+        "score": 0.9266490936279297,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_012_crop_01",
+        "score": 0.9212913513183594,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_012_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_HSCL_106_crop_01",
+      "2019-10-15_FeP_H701L_047_crop_01",
+      "2019-10-15_FeP_H701L_051_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_HSCL_106_crop_01",
+        "score": 0.9497567415237427,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_047_crop_01",
+        "score": 0.9464532136917114,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_051_crop_01",
+        "score": 0.9460272192955017,
+        "structure": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_013_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_089_crop_01",
+      "2019-10-15_FeP_HSCL_084_crop_01",
+      "2019-10-15_FeP_HSCL_094_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_089_crop_01",
+        "score": 0.9255080223083496,
+        "structure": [
+          4,
+          2,
+          6
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_084_crop_01",
+        "score": 0.9253325462341309,
+        "structure": [
+          4,
+          2,
+          4
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_094_crop_01",
+        "score": 0.9222726225852966,
+        "structure": [
+          2,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_058_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_S8_161_crop_01",
+      "2019-10-15_FeP_S8_162_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9661397933959961,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_161_crop_01",
+        "score": 0.9612644910812378,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_162_crop_01",
+        "score": 0.9566535949707031,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_059_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_031_crop_01",
+      "2019-10-15_FeP_H701L_032_crop_01",
+      "2019-05-14_FeP_Huawei_38_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_031_crop_01",
+        "score": 0.9740785360336304,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_032_crop_01",
+        "score": 0.967460036277771,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9668376445770264,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_060_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_S8_161_crop_01",
+      "2019-05-14_FeP_S8_59_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9640474319458008,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_161_crop_01",
+        "score": 0.9595693349838257,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_59_crop_01",
+        "score": 0.9552685022354126,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_061_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_57_crop_01",
+      "2019-05-14_FeP_S8_58_crop_01",
+      "2019-10-15_FeP_H701L_028_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_57_crop_01",
+        "score": 0.9496214389801025,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_58_crop_01",
+        "score": 0.9454578757286072,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.9407512545585632,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_062_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_H701L_028_crop_01",
+      "2019-10-15_FeP_S8_194_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9667752385139465,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.9624847173690796,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_194_crop_01",
+        "score": 0.960716962814331,
+        "structure": [
+          2,
+          2,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_063_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_S8_161_crop_01",
+      "2019-10-15_FeP_H701L_027_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9599460363388062,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_161_crop_01",
+        "score": 0.958397626876831,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_027_crop_01",
+        "score": 0.9562733769416809,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_064_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_57_crop_01",
+      "2019-05-14_FeP_S8_58_crop_01",
+      "2019-10-15_FeP_H701L_028_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_57_crop_01",
+        "score": 0.9523495435714722,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_58_crop_01",
+        "score": 0.9518738985061646,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_028_crop_01",
+        "score": 0.948390543460846,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_096_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_222_crop_01",
+      "2019-10-15_FeP_S8_220_crop_01",
+      "2019-10-15_FeP_S8_217_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_222_crop_01",
+        "score": 0.9661035537719727,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_220_crop_01",
+        "score": 0.9599200487136841,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_217_crop_01",
+        "score": 0.9596230983734131,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_131_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_H701L_105_crop_01",
+      "2019-10-15_FeP_S8_338_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9600542187690735,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_105_crop_01",
+        "score": 0.9578508138656616,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_338_crop_01",
+        "score": 0.9564658403396606,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_132_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_154_crop_01",
+      "2019-10-15_FeP_S8_322_crop_01",
+      "2019-10-15_FeP_S8_344_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_154_crop_01",
+        "score": 0.9660075902938843,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_322_crop_01",
+        "score": 0.9660060405731201,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_344_crop_01",
+        "score": 0.9557965993881226,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_133_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_165_crop_01",
+      "2019-10-15_FeP_H701L_110_crop_01",
+      "2019-10-15_FeP_H701L_166_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_165_crop_01",
+        "score": 0.9640212655067444,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_110_crop_01",
+        "score": 0.9584966897964478,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_166_crop_01",
+        "score": 0.9565896391868591,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_134_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_164_crop_01",
+      "2019-10-15_FeP_S8_327_crop_01",
+      "2019-10-15_FeP_S8_328_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_164_crop_01",
+        "score": 0.9753791093826294,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_327_crop_01",
+        "score": 0.9726610779762268,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_328_crop_01",
+        "score": 0.972012996673584,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_135_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_125_crop_01",
+      "2019-10-15_FeP_H701L_126_crop_01",
+      "2019-10-15_FeP_H701L_124_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_125_crop_01",
+        "score": 0.9591577649116516,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_126_crop_01",
+        "score": 0.9536764025688171,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_124_crop_01",
+        "score": 0.9468083381652832,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_136_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_167_crop_01",
+      "2019-10-15_FeP_H701L_164_crop_01",
+      "2019-10-15_FeP_H701L_163_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_167_crop_01",
+        "score": 0.9797223806381226,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_164_crop_01",
+        "score": 0.9760665893554688,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_163_crop_01",
+        "score": 0.9734203219413757,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_137_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_356_crop_01",
+      "2019-10-15_FeP_S8_355_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9653781652450562,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_356_crop_01",
+        "score": 0.9614156484603882,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_355_crop_01",
+        "score": 0.9602401256561279,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_138_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_H701L_164_crop_01",
+      "2019-10-15_FeP_H701L_159_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9658570885658264,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_164_crop_01",
+        "score": 0.9610457420349121,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_159_crop_01",
+        "score": 0.9596708416938782,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_139_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_166_crop_01",
+      "2019-10-15_FeP_H701L_165_crop_01",
+      "2019-10-15_FeP_H701L_169_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_166_crop_01",
+        "score": 0.9778993725776672,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_165_crop_01",
+        "score": 0.9770722389221191,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_169_crop_01",
+        "score": 0.9688981771469116,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_140_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_147_crop_01",
+      "2019-10-15_FeP_H701L_144_crop_01",
+      "2019-10-15_FeP_H701L_150_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_147_crop_01",
+        "score": 0.9716174006462097,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_144_crop_01",
+        "score": 0.9650530219078064,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_150_crop_01",
+        "score": 0.9635768532752991,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_141_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_102_crop_01",
+      "2019-10-15_FeP_H701L_145_crop_01",
+      "2019-10-15_FeP_H701L_166_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_102_crop_01",
+        "score": 0.9722688794136047,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_145_crop_01",
+        "score": 0.970847487449646,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_166_crop_01",
+        "score": 0.9679689407348633,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_142_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_146_crop_01",
+      "2019-10-15_FeP_H701L_163_crop_01",
+      "2019-10-15_FeP_H701L_167_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_146_crop_01",
+        "score": 0.9691330790519714,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_163_crop_01",
+        "score": 0.9645581841468811,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_167_crop_01",
+        "score": 0.9619338512420654,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_143_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_H701L_151_crop_01",
+      "2019-10-15_FeP_H701L_161_crop_01",
+      "2019-10-15_FeP_H701L_150_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_H701L_151_crop_01",
+        "score": 0.9692336320877075,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_161_crop_01",
+        "score": 0.9593521356582642,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_150_crop_01",
+        "score": 0.958580732345581,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_121_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01",
+      "2019-05-14_FeP_Huawei_38_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9692920446395874,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9512516856193542,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9493304491043091,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_122_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-10-15_FeP_HSCL_046_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9629982709884644,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_046_crop_01",
+        "score": 0.9550713896751404,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9550103545188904,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_123_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_41_crop_01",
+      "2019-05-14_FeP_Huawei_38_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_41_crop_01",
+        "score": 0.9779950380325317,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9618802666664124,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9562097787857056,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_132_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_S8_62_crop_01",
+      "2019-05-14_FeP_S8_57_crop_01",
+      "2019-05-14_FeP_S8_59_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_S8_62_crop_01",
+        "score": 0.9623088240623474,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_57_crop_01",
+        "score": 0.9592016935348511,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_59_crop_01",
+        "score": 0.9580485820770264,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_133_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_160_crop_01",
+      "2019-05-14_FeP_S8_62_crop_01",
+      "2019-10-15_FeP_S8_022_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_160_crop_01",
+        "score": 0.97120201587677,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-05-14_FeP_S8_62_crop_01",
+        "score": 0.9674737453460693,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_022_crop_01",
+        "score": 0.9661535024642944,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_134_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_38_crop_01",
+      "2019-10-15_FeP_S8_043_crop_01",
+      "2019-10-15_FeP_H701L_029_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9425415992736816,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_043_crop_01",
+        "score": 0.9409160614013672,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_029_crop_01",
+        "score": 0.9368777871131897,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_135_crop_01",
+    "top3_ids": [
+      "2019-05-14_FeP_Huawei_38_crop_01",
+      "2019-10-15_FeP_S8_043_crop_01",
+      "2019-10-15_FeP_HSCL_046_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-05-14_FeP_Huawei_38_crop_01",
+        "score": 0.9510094523429871,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_043_crop_01",
+        "score": 0.9509576559066772,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_046_crop_01",
+        "score": 0.9502513408660889,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_136_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_043_crop_01",
+      "2019-10-15_FeP_HSCL_049_crop_01",
+      "2019-10-15_FeP_H701L_032_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_043_crop_01",
+        "score": 0.9604572057723999,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_HSCL_049_crop_01",
+        "score": 0.9551874399185181,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_032_crop_01",
+        "score": 0.9532796144485474,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_223_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_222_crop_01",
+      "2019-10-15_FeP_S8_221_crop_01",
+      "2019-10-15_FeP_S8_216_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_222_crop_01",
+        "score": 0.9784787893295288,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_221_crop_01",
+        "score": 0.9784622192382812,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_216_crop_01",
+        "score": 0.9748464822769165,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_224_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_216_crop_01",
+      "2019-10-15_FeP_S8_222_crop_01",
+      "2019-10-15_FeP_S8_218_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_216_crop_01",
+        "score": 0.9708206653594971,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_222_crop_01",
+        "score": 0.9702336192131042,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_218_crop_01",
+        "score": 0.9681092500686646,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_225_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_215_crop_01",
+      "2019-10-15_FeP_S8_220_crop_01",
+      "2019-10-15_FeP_S8_211_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_215_crop_01",
+        "score": 0.9757573008537292,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_220_crop_01",
+        "score": 0.9692539572715759,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_211_crop_01",
+        "score": 0.9660630226135254,
+        "structure": [
+          2,
+          2,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_287_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_350_crop_01",
+      "2019-10-15_FeP_S8_356_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9771556854248047,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_350_crop_01",
+        "score": 0.969063401222229,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_356_crop_01",
+        "score": 0.9689977765083313,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_288_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_S8_343_crop_01",
+      "2019-10-15_FeP_S8_352_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9768139123916626,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_343_crop_01",
+        "score": 0.9754522442817688,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_352_crop_01",
+        "score": 0.9706729650497437,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_289_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_332_crop_01",
+      "2019-10-15_FeP_S8_336_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.9696660041809082,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_336_crop_01",
+        "score": 0.9686986207962036,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9677005410194397,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_290_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_343_crop_01",
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_343_crop_01",
+        "score": 0.9831891655921936,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9769704341888428,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9720361232757568,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_291_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_338_crop_01",
+      "2019-10-15_FeP_S8_269_crop_01",
+      "2019-10-15_FeP_S8_357_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_338_crop_01",
+        "score": 0.9586031436920166,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_269_crop_01",
+        "score": 0.9557334780693054,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_357_crop_01",
+        "score": 0.9550347328186035,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_292_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_356_crop_01",
+      "2019-10-15_FeP_S8_268_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9668489694595337,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_356_crop_01",
+        "score": 0.9661837220191956,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_268_crop_01",
+        "score": 0.9645057916641235,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_293_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_340_crop_01",
+      "2019-10-15_FeP_S8_345_crop_01",
+      "2019-10-15_FeP_S8_333_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_340_crop_01",
+        "score": 0.9639284610748291,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_345_crop_01",
+        "score": 0.9623608589172363,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_333_crop_01",
+        "score": 0.9615738987922668,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_294_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_356_crop_01",
+      "2019-10-15_FeP_S8_321_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9662525653839111,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_356_crop_01",
+        "score": 0.9659112095832825,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9657716751098633,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_295_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_267_crop_01",
+      "2019-10-15_FeP_S8_322_crop_01",
+      "2019-10-15_FeP_S8_342_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_267_crop_01",
+        "score": 0.9652851223945618,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_322_crop_01",
+        "score": 0.9635426998138428,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_342_crop_01",
+        "score": 0.9630266427993774,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_296_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_348_crop_01",
+      "2019-10-15_FeP_S8_349_crop_01",
+      "2019-10-15_FeP_S8_338_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_348_crop_01",
+        "score": 0.9478626847267151,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_349_crop_01",
+        "score": 0.9354718923568726,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_338_crop_01",
+        "score": 0.9336984157562256,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_297_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_348_crop_01",
+      "2019-10-15_FeP_S8_349_crop_01",
+      "2019-10-15_FeP_S8_338_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_348_crop_01",
+        "score": 0.9582297801971436,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_349_crop_01",
+        "score": 0.9548978209495544,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_338_crop_01",
+        "score": 0.9533700942993164,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_298_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_332_crop_01",
+      "2019-10-15_FeP_S8_336_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9773169755935669,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.973848819732666,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_336_crop_01",
+        "score": 0.9717103838920593,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_299_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_327_crop_01",
+      "2019-10-15_FeP_S8_328_crop_01",
+      "2019-10-15_FeP_S8_333_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_327_crop_01",
+        "score": 0.9631617069244385,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_328_crop_01",
+        "score": 0.9621536731719971,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_333_crop_01",
+        "score": 0.9565144777297974,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_300_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_337_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9645143747329712,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9615985155105591,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9597210884094238,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_301_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_251_crop_01",
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_251_crop_01",
+        "score": 0.9666861295700073,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9616163372993469,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9609994888305664,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_302_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_332_crop_01",
+      "2019-10-15_FeP_S8_337_crop_01",
+      "2019-10-15_FeP_S8_336_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.970651388168335,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9689887762069702,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_336_crop_01",
+        "score": 0.9683597683906555,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_303_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_332_crop_01",
+      "2019-10-15_FeP_S8_337_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.971491813659668,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.9709810018539429,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9705203175544739,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_304_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_336_crop_01",
+      "2019-10-15_FeP_S8_337_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9739569425582886,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_336_crop_01",
+        "score": 0.9708150625228882,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9699673056602478,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_305_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_336_crop_01",
+      "2019-10-15_FeP_S8_332_crop_01",
+      "2019-10-15_FeP_S8_337_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_336_crop_01",
+        "score": 0.9701359272003174,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.9688817262649536,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9680663347244263,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_306_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_337_crop_01",
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_332_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9731884002685547,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9695619344711304,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.9594757556915283,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_307_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_337_crop_01",
+      "2019-10-15_FeP_S8_335_crop_01",
+      "2019-10-15_FeP_S8_332_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_337_crop_01",
+        "score": 0.9759489893913269,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_335_crop_01",
+        "score": 0.9678472280502319,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_332_crop_01",
+        "score": 0.9614574313163757,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_308_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_329_crop_01",
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_S8_352_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_329_crop_01",
+        "score": 0.9780586957931519,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9732100963592529,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_352_crop_01",
+        "score": 0.9709656834602356,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_309_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_320_crop_01",
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_320_crop_01",
+        "score": 0.9784550070762634,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.974414587020874,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9727450609207153,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_310_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_317_crop_01",
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_S8_329_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9791961908340454,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.974892795085907,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_329_crop_01",
+        "score": 0.9745567440986633,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_311_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_355_crop_01",
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_H701L_159_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_355_crop_01",
+        "score": 0.975394606590271,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9729442596435547,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_H701L_159_crop_01",
+        "score": 0.9695940613746643,
+        "structure": [
+          2,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_312_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_327_crop_01",
+      "2019-10-15_FeP_S8_328_crop_01",
+      "2019-10-15_FeP_S8_325_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_327_crop_01",
+        "score": 0.981817364692688,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_328_crop_01",
+        "score": 0.9806523323059082,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_325_crop_01",
+        "score": 0.9759358167648315,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_313_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_325_crop_01",
+      "2019-10-15_FeP_S8_262_crop_01",
+      "2019-10-15_FeP_S8_326_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_325_crop_01",
+        "score": 0.9800268411636353,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_262_crop_01",
+        "score": 0.9779179096221924,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9773088097572327,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_314_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_320_crop_01",
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_329_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_320_crop_01",
+        "score": 0.9835999011993408,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9834547638893127,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_329_crop_01",
+        "score": 0.9792871475219727,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_315_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_321_crop_01",
+      "2019-10-15_FeP_S8_320_crop_01",
+      "2019-10-15_FeP_S8_317_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9706207513809204,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_320_crop_01",
+        "score": 0.970550537109375,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_317_crop_01",
+        "score": 0.9702574610710144,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_316_crop_01",
+    "top3_ids": [
+      "2019-10-15_FeP_S8_329_crop_01",
+      "2019-10-15_FeP_S8_326_crop_01",
+      "2019-10-15_FeP_S8_321_crop_01"
+    ],
+    "neighbors": [
+      {
+        "image_id": "2019-10-15_FeP_S8_329_crop_01",
+        "score": 0.9793331623077393,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_326_crop_01",
+        "score": 0.9764306545257568,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "image_id": "2019-10-15_FeP_S8_321_crop_01",
+        "score": 0.9749717116355896,
+        "structure": [
+          4,
+          2,
+          1
+        ]
+      }
+    ]
+  }
+]

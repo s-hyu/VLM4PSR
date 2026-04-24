@@ -1,0 +1,9585 @@
+[
+  {
+    "image_id": "20180723_093526",
+    "file_name": "20180723_093526.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "20180723_094015",
+    "file_name": "20180723_094015.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_05",
+    "file_name": "2019-05-14_FeP_Huawei_05.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_10",
+    "file_name": "2019-05-14_FeP_Huawei_10.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_115",
+    "file_name": "2019-05-14_FeP_Huawei_115.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_116",
+    "file_name": "2019-05-14_FeP_Huawei_116.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_117",
+    "file_name": "2019-05-14_FeP_Huawei_117.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_118",
+    "file_name": "2019-05-14_FeP_Huawei_118.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_120",
+    "file_name": "2019-05-14_FeP_Huawei_120.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_129",
+    "file_name": "2019-05-14_FeP_Huawei_129.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_131",
+    "file_name": "2019-05-14_FeP_Huawei_131.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_132",
+    "file_name": "2019-05-14_FeP_Huawei_132.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_133",
+    "file_name": "2019-05-14_FeP_Huawei_133.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_134",
+    "file_name": "2019-05-14_FeP_Huawei_134.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_135",
+    "file_name": "2019-05-14_FeP_Huawei_135.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_136",
+    "file_name": "2019-05-14_FeP_Huawei_136.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_137",
+    "file_name": "2019-05-14_FeP_Huawei_137.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_138",
+    "file_name": "2019-05-14_FeP_Huawei_138.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_139",
+    "file_name": "2019-05-14_FeP_Huawei_139.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_140",
+    "file_name": "2019-05-14_FeP_Huawei_140.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_141",
+    "file_name": "2019-05-14_FeP_Huawei_141.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_145",
+    "file_name": "2019-05-14_FeP_Huawei_145.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_146",
+    "file_name": "2019-05-14_FeP_Huawei_146.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_21",
+    "file_name": "2019-05-14_FeP_Huawei_21.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_22",
+    "file_name": "2019-05-14_FeP_Huawei_22.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_25",
+    "file_name": "2019-05-14_FeP_Huawei_25.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_26",
+    "file_name": "2019-05-14_FeP_Huawei_26.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_35",
+    "file_name": "2019-05-14_FeP_Huawei_35.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_36",
+    "file_name": "2019-05-14_FeP_Huawei_36.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_38",
+    "file_name": "2019-05-14_FeP_Huawei_38.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_46",
+    "file_name": "2019-05-14_FeP_Huawei_46.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_48",
+    "file_name": "2019-05-14_FeP_Huawei_48.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_49",
+    "file_name": "2019-05-14_FeP_Huawei_49.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_50",
+    "file_name": "2019-05-14_FeP_Huawei_50.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_51",
+    "file_name": "2019-05-14_FeP_Huawei_51.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_52",
+    "file_name": "2019-05-14_FeP_Huawei_52.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_53",
+    "file_name": "2019-05-14_FeP_Huawei_53.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_72",
+    "file_name": "2019-05-14_FeP_Huawei_72.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_73",
+    "file_name": "2019-05-14_FeP_Huawei_73.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_74",
+    "file_name": "2019-05-14_FeP_Huawei_74.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_75",
+    "file_name": "2019-05-14_FeP_Huawei_75.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_76",
+    "file_name": "2019-05-14_FeP_Huawei_76.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_77",
+    "file_name": "2019-05-14_FeP_Huawei_77.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_80",
+    "file_name": "2019-05-14_FeP_Huawei_80.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_81",
+    "file_name": "2019-05-14_FeP_Huawei_81.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_82",
+    "file_name": "2019-05-14_FeP_Huawei_82.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_83",
+    "file_name": "2019-05-14_FeP_Huawei_83.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_85",
+    "file_name": "2019-05-14_FeP_Huawei_85.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_86",
+    "file_name": "2019-05-14_FeP_Huawei_86.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_107",
+    "file_name": "2019-05-14_FeP_S5_107.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_108",
+    "file_name": "2019-05-14_FeP_S5_108.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_110",
+    "file_name": "2019-05-14_FeP_S5_110.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_113",
+    "file_name": "2019-05-14_FeP_S5_113.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_115",
+    "file_name": "2019-05-14_FeP_S5_115.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_119",
+    "file_name": "2019-05-14_FeP_S5_119.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_135",
+    "file_name": "2019-05-14_FeP_S5_135.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 2,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_136",
+    "file_name": "2019-05-14_FeP_S5_136.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_137",
+    "file_name": "2019-05-14_FeP_S5_137.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_138",
+    "file_name": "2019-05-14_FeP_S5_138.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_139",
+    "file_name": "2019-05-14_FeP_S5_139.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_141",
+    "file_name": "2019-05-14_FeP_S5_141.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_143",
+    "file_name": "2019-05-14_FeP_S5_143.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_147",
+    "file_name": "2019-05-14_FeP_S5_147.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_148",
+    "file_name": "2019-05-14_FeP_S5_148.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_149",
+    "file_name": "2019-05-14_FeP_S5_149.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_150",
+    "file_name": "2019-05-14_FeP_S5_150.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_151",
+    "file_name": "2019-05-14_FeP_S5_151.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_152",
+    "file_name": "2019-05-14_FeP_S5_152.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_157",
+    "file_name": "2019-05-14_FeP_S5_157.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_158",
+    "file_name": "2019-05-14_FeP_S5_158.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_167",
+    "file_name": "2019-05-14_FeP_S5_167.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_169",
+    "file_name": "2019-05-14_FeP_S5_169.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_176",
+    "file_name": "2019-05-14_FeP_S5_176.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_177",
+    "file_name": "2019-05-14_FeP_S5_177.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_178",
+    "file_name": "2019-05-14_FeP_S5_178.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_179",
+    "file_name": "2019-05-14_FeP_S5_179.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_186",
+    "file_name": "2019-05-14_FeP_S5_186.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_188",
+    "file_name": "2019-05-14_FeP_S5_188.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_205",
+    "file_name": "2019-05-14_FeP_S5_205.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_206",
+    "file_name": "2019-05-14_FeP_S5_206.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_207",
+    "file_name": "2019-05-14_FeP_S5_207.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_208",
+    "file_name": "2019-05-14_FeP_S5_208.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_209",
+    "file_name": "2019-05-14_FeP_S5_209.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_211",
+    "file_name": "2019-05-14_FeP_S5_211.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_213",
+    "file_name": "2019-05-14_FeP_S5_213.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_214",
+    "file_name": "2019-05-14_FeP_S5_214.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_215",
+    "file_name": "2019-05-14_FeP_S5_215.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_216",
+    "file_name": "2019-05-14_FeP_S5_216.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_217",
+    "file_name": "2019-05-14_FeP_S5_217.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_219",
+    "file_name": "2019-05-14_FeP_S5_219.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_223",
+    "file_name": "2019-05-14_FeP_S5_223.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_224",
+    "file_name": "2019-05-14_FeP_S5_224.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_225",
+    "file_name": "2019-05-14_FeP_S5_225.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_226",
+    "file_name": "2019-05-14_FeP_S5_226.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_227",
+    "file_name": "2019-05-14_FeP_S5_227.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_228",
+    "file_name": "2019-05-14_FeP_S5_228.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_229",
+    "file_name": "2019-05-14_FeP_S5_229.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_230",
+    "file_name": "2019-05-14_FeP_S5_230.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_232",
+    "file_name": "2019-05-14_FeP_S5_232.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_238",
+    "file_name": "2019-05-14_FeP_S5_238.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_239",
+    "file_name": "2019-05-14_FeP_S5_239.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_240",
+    "file_name": "2019-05-14_FeP_S5_240.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_241",
+    "file_name": "2019-05-14_FeP_S5_241.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_242",
+    "file_name": "2019-05-14_FeP_S5_242.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_246",
+    "file_name": "2019-05-14_FeP_S5_246.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_248",
+    "file_name": "2019-05-14_FeP_S5_248.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_249",
+    "file_name": "2019-05-14_FeP_S5_249.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_40",
+    "file_name": "2019-05-14_FeP_S5_40.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_41",
+    "file_name": "2019-05-14_FeP_S5_41.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_42",
+    "file_name": "2019-05-14_FeP_S5_42.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_49",
+    "file_name": "2019-05-14_FeP_S5_49.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_50",
+    "file_name": "2019-05-14_FeP_S5_50.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_51",
+    "file_name": "2019-05-14_FeP_S5_51.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_55",
+    "file_name": "2019-05-14_FeP_S5_55.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_56",
+    "file_name": "2019-05-14_FeP_S5_56.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_57",
+    "file_name": "2019-05-14_FeP_S5_57.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_58",
+    "file_name": "2019-05-14_FeP_S5_58.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_59",
+    "file_name": "2019-05-14_FeP_S5_59.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_75",
+    "file_name": "2019-05-14_FeP_S5_75.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_77",
+    "file_name": "2019-05-14_FeP_S5_77.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_78",
+    "file_name": "2019-05-14_FeP_S5_78.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_79",
+    "file_name": "2019-05-14_FeP_S5_79.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_80",
+    "file_name": "2019-05-14_FeP_S5_80.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S5_81",
+    "file_name": "2019-05-14_FeP_S5_81.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_100",
+    "file_name": "2019-05-14_FeP_S8_100.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_102",
+    "file_name": "2019-05-14_FeP_S8_102.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_103",
+    "file_name": "2019-05-14_FeP_S8_103.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_104",
+    "file_name": "2019-05-14_FeP_S8_104.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_105",
+    "file_name": "2019-05-14_FeP_S8_105.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_106",
+    "file_name": "2019-05-14_FeP_S8_106.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_107",
+    "file_name": "2019-05-14_FeP_S8_107.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_108",
+    "file_name": "2019-05-14_FeP_S8_108.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_109",
+    "file_name": "2019-05-14_FeP_S8_109.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_11",
+    "file_name": "2019-05-14_FeP_S8_11.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_110",
+    "file_name": "2019-05-14_FeP_S8_110.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_111",
+    "file_name": "2019-05-14_FeP_S8_111.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_113",
+    "file_name": "2019-05-14_FeP_S8_113.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_114",
+    "file_name": "2019-05-14_FeP_S8_114.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_115",
+    "file_name": "2019-05-14_FeP_S8_115.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_116",
+    "file_name": "2019-05-14_FeP_S8_116.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_117",
+    "file_name": "2019-05-14_FeP_S8_117.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_118",
+    "file_name": "2019-05-14_FeP_S8_118.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_119",
+    "file_name": "2019-05-14_FeP_S8_119.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_128",
+    "file_name": "2019-05-14_FeP_S8_128.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_129",
+    "file_name": "2019-05-14_FeP_S8_129.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_130",
+    "file_name": "2019-05-14_FeP_S8_130.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_14",
+    "file_name": "2019-05-14_FeP_S8_14.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_15",
+    "file_name": "2019-05-14_FeP_S8_15.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_159",
+    "file_name": "2019-05-14_FeP_S8_159.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_16",
+    "file_name": "2019-05-14_FeP_S8_16.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_160",
+    "file_name": "2019-05-14_FeP_S8_160.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_161",
+    "file_name": "2019-05-14_FeP_S8_161.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_162",
+    "file_name": "2019-05-14_FeP_S8_162.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_163",
+    "file_name": "2019-05-14_FeP_S8_163.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_164",
+    "file_name": "2019-05-14_FeP_S8_164.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_171",
+    "file_name": "2019-05-14_FeP_S8_171.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_172",
+    "file_name": "2019-05-14_FeP_S8_172.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_190",
+    "file_name": "2019-05-14_FeP_S8_190.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_192",
+    "file_name": "2019-05-14_FeP_S8_192.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_193",
+    "file_name": "2019-05-14_FeP_S8_193.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_194",
+    "file_name": "2019-05-14_FeP_S8_194.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_198",
+    "file_name": "2019-05-14_FeP_S8_198.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_201",
+    "file_name": "2019-05-14_FeP_S8_201.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_202",
+    "file_name": "2019-05-14_FeP_S8_202.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_203",
+    "file_name": "2019-05-14_FeP_S8_203.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_205",
+    "file_name": "2019-05-14_FeP_S8_205.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_206",
+    "file_name": "2019-05-14_FeP_S8_206.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_207",
+    "file_name": "2019-05-14_FeP_S8_207.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_208",
+    "file_name": "2019-05-14_FeP_S8_208.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_209",
+    "file_name": "2019-05-14_FeP_S8_209.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_210",
+    "file_name": "2019-05-14_FeP_S8_210.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_211",
+    "file_name": "2019-05-14_FeP_S8_211.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_212",
+    "file_name": "2019-05-14_FeP_S8_212.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_214",
+    "file_name": "2019-05-14_FeP_S8_214.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_216",
+    "file_name": "2019-05-14_FeP_S8_216.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_217",
+    "file_name": "2019-05-14_FeP_S8_217.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_218",
+    "file_name": "2019-05-14_FeP_S8_218.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_219",
+    "file_name": "2019-05-14_FeP_S8_219.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_220",
+    "file_name": "2019-05-14_FeP_S8_220.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_221",
+    "file_name": "2019-05-14_FeP_S8_221.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 5,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_223",
+    "file_name": "2019-05-14_FeP_S8_223.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_224",
+    "file_name": "2019-05-14_FeP_S8_224.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_225",
+    "file_name": "2019-05-14_FeP_S8_225.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_226",
+    "file_name": "2019-05-14_FeP_S8_226.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_236",
+    "file_name": "2019-05-14_FeP_S8_236.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_255",
+    "file_name": "2019-05-14_FeP_S8_255.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_256",
+    "file_name": "2019-05-14_FeP_S8_256.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_259",
+    "file_name": "2019-05-14_FeP_S8_259.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_260",
+    "file_name": "2019-05-14_FeP_S8_260.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_265",
+    "file_name": "2019-05-14_FeP_S8_265.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_266",
+    "file_name": "2019-05-14_FeP_S8_266.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_267",
+    "file_name": "2019-05-14_FeP_S8_267.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_269",
+    "file_name": "2019-05-14_FeP_S8_269.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_29",
+    "file_name": "2019-05-14_FeP_S8_29.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_30",
+    "file_name": "2019-05-14_FeP_S8_30.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_31",
+    "file_name": "2019-05-14_FeP_S8_31.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_32",
+    "file_name": "2019-05-14_FeP_S8_32.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_33",
+    "file_name": "2019-05-14_FeP_S8_33.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_35",
+    "file_name": "2019-05-14_FeP_S8_35.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_36",
+    "file_name": "2019-05-14_FeP_S8_36.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_37",
+    "file_name": "2019-05-14_FeP_S8_37.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_58",
+    "file_name": "2019-05-14_FeP_S8_58.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_59",
+    "file_name": "2019-05-14_FeP_S8_59.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_61",
+    "file_name": "2019-05-14_FeP_S8_61.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_62",
+    "file_name": "2019-05-14_FeP_S8_62.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_69",
+    "file_name": "2019-05-14_FeP_S8_69.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_72",
+    "file_name": "2019-05-14_FeP_S8_72.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_75",
+    "file_name": "2019-05-14_FeP_S8_75.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_76",
+    "file_name": "2019-05-14_FeP_S8_76.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_77",
+    "file_name": "2019-05-14_FeP_S8_77.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-05-14_FeP_S8_78",
+    "file_name": "2019-05-14_FeP_S8_78.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 12
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_001",
+    "file_name": "2019-09-27_001.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_002",
+    "file_name": "2019-09-27_002.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_003",
+    "file_name": "2019-09-27_003.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_004",
+    "file_name": "2019-09-27_004.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_007",
+    "file_name": "2019-09-27_007.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 8,
+        "total_packages": 64
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_008",
+    "file_name": "2019-09-27_008.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 8,
+        "total_packages": 64
+      }
+    ]
+  },
+  {
+    "image_id": "2019-09-27_009",
+    "file_name": "2019-09-27_009.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_001",
+    "file_name": "2019-10-15_FeP_H701L_001.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_003",
+    "file_name": "2019-10-15_FeP_H701L_003.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_004",
+    "file_name": "2019-10-15_FeP_H701L_004.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_005",
+    "file_name": "2019-10-15_FeP_H701L_005.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_007",
+    "file_name": "2019-10-15_FeP_H701L_007.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_008",
+    "file_name": "2019-10-15_FeP_H701L_008.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_009",
+    "file_name": "2019-10-15_FeP_H701L_009.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_010",
+    "file_name": "2019-10-15_FeP_H701L_010.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_011",
+    "file_name": "2019-10-15_FeP_H701L_011.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_012",
+    "file_name": "2019-10-15_FeP_H701L_012.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_013",
+    "file_name": "2019-10-15_FeP_H701L_013.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_017",
+    "file_name": "2019-10-15_FeP_H701L_017.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_018",
+    "file_name": "2019-10-15_FeP_H701L_018.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_019",
+    "file_name": "2019-10-15_FeP_H701L_019.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_021",
+    "file_name": "2019-10-15_FeP_H701L_021.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_022",
+    "file_name": "2019-10-15_FeP_H701L_022.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_023",
+    "file_name": "2019-10-15_FeP_H701L_023.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_024",
+    "file_name": "2019-10-15_FeP_H701L_024.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_026",
+    "file_name": "2019-10-15_FeP_H701L_026.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_029",
+    "file_name": "2019-10-15_FeP_H701L_029.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_030",
+    "file_name": "2019-10-15_FeP_H701L_030.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_031",
+    "file_name": "2019-10-15_FeP_H701L_031.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_033",
+    "file_name": "2019-10-15_FeP_H701L_033.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_035",
+    "file_name": "2019-10-15_FeP_H701L_035.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_037",
+    "file_name": "2019-10-15_FeP_H701L_037.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_038",
+    "file_name": "2019-10-15_FeP_H701L_038.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_039",
+    "file_name": "2019-10-15_FeP_H701L_039.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_040",
+    "file_name": "2019-10-15_FeP_H701L_040.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_042",
+    "file_name": "2019-10-15_FeP_H701L_042.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_044",
+    "file_name": "2019-10-15_FeP_H701L_044.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_045",
+    "file_name": "2019-10-15_FeP_H701L_045.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_046",
+    "file_name": "2019-10-15_FeP_H701L_046.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_047",
+    "file_name": "2019-10-15_FeP_H701L_047.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_048",
+    "file_name": "2019-10-15_FeP_H701L_048.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_049",
+    "file_name": "2019-10-15_FeP_H701L_049.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_050",
+    "file_name": "2019-10-15_FeP_H701L_050.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_051",
+    "file_name": "2019-10-15_FeP_H701L_051.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_052",
+    "file_name": "2019-10-15_FeP_H701L_052.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_055",
+    "file_name": "2019-10-15_FeP_H701L_055.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_056",
+    "file_name": "2019-10-15_FeP_H701L_056.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_057",
+    "file_name": "2019-10-15_FeP_H701L_057.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_065",
+    "file_name": "2019-10-15_FeP_H701L_065.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_066",
+    "file_name": "2019-10-15_FeP_H701L_066.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_067",
+    "file_name": "2019-10-15_FeP_H701L_067.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_068",
+    "file_name": "2019-10-15_FeP_H701L_068.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_069",
+    "file_name": "2019-10-15_FeP_H701L_069.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_070",
+    "file_name": "2019-10-15_FeP_H701L_070.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_071",
+    "file_name": "2019-10-15_FeP_H701L_071.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_072",
+    "file_name": "2019-10-15_FeP_H701L_072.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_073",
+    "file_name": "2019-10-15_FeP_H701L_073.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_074",
+    "file_name": "2019-10-15_FeP_H701L_074.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_075",
+    "file_name": "2019-10-15_FeP_H701L_075.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_076",
+    "file_name": "2019-10-15_FeP_H701L_076.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_077",
+    "file_name": "2019-10-15_FeP_H701L_077.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_078",
+    "file_name": "2019-10-15_FeP_H701L_078.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_079",
+    "file_name": "2019-10-15_FeP_H701L_079.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_081",
+    "file_name": "2019-10-15_FeP_H701L_081.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_082",
+    "file_name": "2019-10-15_FeP_H701L_082.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_083",
+    "file_name": "2019-10-15_FeP_H701L_083.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 16
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_085",
+    "file_name": "2019-10-15_FeP_H701L_085.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_086",
+    "file_name": "2019-10-15_FeP_H701L_086.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_087",
+    "file_name": "2019-10-15_FeP_H701L_087.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_088",
+    "file_name": "2019-10-15_FeP_H701L_088.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_089",
+    "file_name": "2019-10-15_FeP_H701L_089.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_090",
+    "file_name": "2019-10-15_FeP_H701L_090.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_092",
+    "file_name": "2019-10-15_FeP_H701L_092.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_093",
+    "file_name": "2019-10-15_FeP_H701L_093.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_094",
+    "file_name": "2019-10-15_FeP_H701L_094.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_095",
+    "file_name": "2019-10-15_FeP_H701L_095.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_099",
+    "file_name": "2019-10-15_FeP_H701L_099.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 2,
+        "rows": 4,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 16
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_100",
+    "file_name": "2019-10-15_FeP_H701L_100.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 2,
+        "rows": 4,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 16
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_102",
+    "file_name": "2019-10-15_FeP_H701L_102.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_104",
+    "file_name": "2019-10-15_FeP_H701L_104.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_106",
+    "file_name": "2019-10-15_FeP_H701L_106.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_108",
+    "file_name": "2019-10-15_FeP_H701L_108.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_109",
+    "file_name": "2019-10-15_FeP_H701L_109.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_110",
+    "file_name": "2019-10-15_FeP_H701L_110.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_111",
+    "file_name": "2019-10-15_FeP_H701L_111.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_112",
+    "file_name": "2019-10-15_FeP_H701L_112.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_113",
+    "file_name": "2019-10-15_FeP_H701L_113.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_114",
+    "file_name": "2019-10-15_FeP_H701L_114.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_115",
+    "file_name": "2019-10-15_FeP_H701L_115.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_116",
+    "file_name": "2019-10-15_FeP_H701L_116.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_117",
+    "file_name": "2019-10-15_FeP_H701L_117.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_118",
+    "file_name": "2019-10-15_FeP_H701L_118.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_119",
+    "file_name": "2019-10-15_FeP_H701L_119.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_120",
+    "file_name": "2019-10-15_FeP_H701L_120.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_121",
+    "file_name": "2019-10-15_FeP_H701L_121.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_122",
+    "file_name": "2019-10-15_FeP_H701L_122.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_123",
+    "file_name": "2019-10-15_FeP_H701L_123.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_124",
+    "file_name": "2019-10-15_FeP_H701L_124.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_125",
+    "file_name": "2019-10-15_FeP_H701L_125.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_126",
+    "file_name": "2019-10-15_FeP_H701L_126.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_127",
+    "file_name": "2019-10-15_FeP_H701L_127.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_128",
+    "file_name": "2019-10-15_FeP_H701L_128.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_129",
+    "file_name": "2019-10-15_FeP_H701L_129.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_130",
+    "file_name": "2019-10-15_FeP_H701L_130.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_144",
+    "file_name": "2019-10-15_FeP_H701L_144.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_145",
+    "file_name": "2019-10-15_FeP_H701L_145.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_147",
+    "file_name": "2019-10-15_FeP_H701L_147.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_148",
+    "file_name": "2019-10-15_FeP_H701L_148.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_150",
+    "file_name": "2019-10-15_FeP_H701L_150.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_151",
+    "file_name": "2019-10-15_FeP_H701L_151.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_152",
+    "file_name": "2019-10-15_FeP_H701L_152.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_153",
+    "file_name": "2019-10-15_FeP_H701L_153.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_154",
+    "file_name": "2019-10-15_FeP_H701L_154.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_156",
+    "file_name": "2019-10-15_FeP_H701L_156.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_157",
+    "file_name": "2019-10-15_FeP_H701L_157.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_158",
+    "file_name": "2019-10-15_FeP_H701L_158.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_159",
+    "file_name": "2019-10-15_FeP_H701L_159.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_160",
+    "file_name": "2019-10-15_FeP_H701L_160.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_161",
+    "file_name": "2019-10-15_FeP_H701L_161.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_162",
+    "file_name": "2019-10-15_FeP_H701L_162.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_164",
+    "file_name": "2019-10-15_FeP_H701L_164.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_165",
+    "file_name": "2019-10-15_FeP_H701L_165.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_166",
+    "file_name": "2019-10-15_FeP_H701L_166.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_167",
+    "file_name": "2019-10-15_FeP_H701L_167.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_168",
+    "file_name": "2019-10-15_FeP_H701L_168.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_H701L_169",
+    "file_name": "2019-10-15_FeP_H701L_169.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_001",
+    "file_name": "2019-10-15_FeP_HSCL_001.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_002",
+    "file_name": "2019-10-15_FeP_HSCL_002.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_003",
+    "file_name": "2019-10-15_FeP_HSCL_003.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_004",
+    "file_name": "2019-10-15_FeP_HSCL_004.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_005",
+    "file_name": "2019-10-15_FeP_HSCL_005.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_006",
+    "file_name": "2019-10-15_FeP_HSCL_006.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_007",
+    "file_name": "2019-10-15_FeP_HSCL_007.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_009",
+    "file_name": "2019-10-15_FeP_HSCL_009.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_010",
+    "file_name": "2019-10-15_FeP_HSCL_010.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_011",
+    "file_name": "2019-10-15_FeP_HSCL_011.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_012",
+    "file_name": "2019-10-15_FeP_HSCL_012.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_013",
+    "file_name": "2019-10-15_FeP_HSCL_013.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_014",
+    "file_name": "2019-10-15_FeP_HSCL_014.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_015",
+    "file_name": "2019-10-15_FeP_HSCL_015.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_018",
+    "file_name": "2019-10-15_FeP_HSCL_018.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_019",
+    "file_name": "2019-10-15_FeP_HSCL_019.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_021",
+    "file_name": "2019-10-15_FeP_HSCL_021.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_022",
+    "file_name": "2019-10-15_FeP_HSCL_022.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_023",
+    "file_name": "2019-10-15_FeP_HSCL_023.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_024",
+    "file_name": "2019-10-15_FeP_HSCL_024.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_025",
+    "file_name": "2019-10-15_FeP_HSCL_025.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_026",
+    "file_name": "2019-10-15_FeP_HSCL_026.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_027",
+    "file_name": "2019-10-15_FeP_HSCL_027.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_028",
+    "file_name": "2019-10-15_FeP_HSCL_028.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_031",
+    "file_name": "2019-10-15_FeP_HSCL_031.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_032",
+    "file_name": "2019-10-15_FeP_HSCL_032.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_033",
+    "file_name": "2019-10-15_FeP_HSCL_033.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_034",
+    "file_name": "2019-10-15_FeP_HSCL_034.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_035",
+    "file_name": "2019-10-15_FeP_HSCL_035.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_036",
+    "file_name": "2019-10-15_FeP_HSCL_036.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_038",
+    "file_name": "2019-10-15_FeP_HSCL_038.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_039",
+    "file_name": "2019-10-15_FeP_HSCL_039.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_040",
+    "file_name": "2019-10-15_FeP_HSCL_040.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_041",
+    "file_name": "2019-10-15_FeP_HSCL_041.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_042",
+    "file_name": "2019-10-15_FeP_HSCL_042.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_043",
+    "file_name": "2019-10-15_FeP_HSCL_043.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_044",
+    "file_name": "2019-10-15_FeP_HSCL_044.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_045",
+    "file_name": "2019-10-15_FeP_HSCL_045.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_046",
+    "file_name": "2019-10-15_FeP_HSCL_046.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_047",
+    "file_name": "2019-10-15_FeP_HSCL_047.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_048",
+    "file_name": "2019-10-15_FeP_HSCL_048.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_049",
+    "file_name": "2019-10-15_FeP_HSCL_049.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_052",
+    "file_name": "2019-10-15_FeP_HSCL_052.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_054",
+    "file_name": "2019-10-15_FeP_HSCL_054.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_055",
+    "file_name": "2019-10-15_FeP_HSCL_055.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_057",
+    "file_name": "2019-10-15_FeP_HSCL_057.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_059",
+    "file_name": "2019-10-15_FeP_HSCL_059.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_061",
+    "file_name": "2019-10-15_FeP_HSCL_061.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_062",
+    "file_name": "2019-10-15_FeP_HSCL_062.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_065",
+    "file_name": "2019-10-15_FeP_HSCL_065.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_066",
+    "file_name": "2019-10-15_FeP_HSCL_066.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_067",
+    "file_name": "2019-10-15_FeP_HSCL_067.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_068",
+    "file_name": "2019-10-15_FeP_HSCL_068.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_069",
+    "file_name": "2019-10-15_FeP_HSCL_069.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_070",
+    "file_name": "2019-10-15_FeP_HSCL_070.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_072",
+    "file_name": "2019-10-15_FeP_HSCL_072.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_073",
+    "file_name": "2019-10-15_FeP_HSCL_073.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_074",
+    "file_name": "2019-10-15_FeP_HSCL_074.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_075",
+    "file_name": "2019-10-15_FeP_HSCL_075.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_076",
+    "file_name": "2019-10-15_FeP_HSCL_076.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_077",
+    "file_name": "2019-10-15_FeP_HSCL_077.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_078",
+    "file_name": "2019-10-15_FeP_HSCL_078.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_080",
+    "file_name": "2019-10-15_FeP_HSCL_080.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_081",
+    "file_name": "2019-10-15_FeP_HSCL_081.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_082",
+    "file_name": "2019-10-15_FeP_HSCL_082.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_083",
+    "file_name": "2019-10-15_FeP_HSCL_083.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_084",
+    "file_name": "2019-10-15_FeP_HSCL_084.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_085",
+    "file_name": "2019-10-15_FeP_HSCL_085.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_086",
+    "file_name": "2019-10-15_FeP_HSCL_086.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_087",
+    "file_name": "2019-10-15_FeP_HSCL_087.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_088",
+    "file_name": "2019-10-15_FeP_HSCL_088.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_089",
+    "file_name": "2019-10-15_FeP_HSCL_089.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_091",
+    "file_name": "2019-10-15_FeP_HSCL_091.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_092",
+    "file_name": "2019-10-15_FeP_HSCL_092.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_093",
+    "file_name": "2019-10-15_FeP_HSCL_093.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_094",
+    "file_name": "2019-10-15_FeP_HSCL_094.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_095",
+    "file_name": "2019-10-15_FeP_HSCL_095.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_096",
+    "file_name": "2019-10-15_FeP_HSCL_096.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_097",
+    "file_name": "2019-10-15_FeP_HSCL_097.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_098",
+    "file_name": "2019-10-15_FeP_HSCL_098.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_099",
+    "file_name": "2019-10-15_FeP_HSCL_099.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_100",
+    "file_name": "2019-10-15_FeP_HSCL_100.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_101",
+    "file_name": "2019-10-15_FeP_HSCL_101.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_102",
+    "file_name": "2019-10-15_FeP_HSCL_102.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_103",
+    "file_name": "2019-10-15_FeP_HSCL_103.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_105",
+    "file_name": "2019-10-15_FeP_HSCL_105.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_106",
+    "file_name": "2019-10-15_FeP_HSCL_106.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_107",
+    "file_name": "2019-10-15_FeP_HSCL_107.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_108",
+    "file_name": "2019-10-15_FeP_HSCL_108.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_110",
+    "file_name": "2019-10-15_FeP_HSCL_110.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_111",
+    "file_name": "2019-10-15_FeP_HSCL_111.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 3,
+        "cols": 2,
+        "layers": 7,
+        "total_packages": 42
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_112",
+    "file_name": "2019-10-15_FeP_HSCL_112.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_113",
+    "file_name": "2019-10-15_FeP_HSCL_113.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_116",
+    "file_name": "2019-10-15_FeP_HSCL_116.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_117",
+    "file_name": "2019-10-15_FeP_HSCL_117.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_119",
+    "file_name": "2019-10-15_FeP_HSCL_119.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_120",
+    "file_name": "2019-10-15_FeP_HSCL_120.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_128",
+    "file_name": "2019-10-15_FeP_HSCL_128.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_129",
+    "file_name": "2019-10-15_FeP_HSCL_129.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_130",
+    "file_name": "2019-10-15_FeP_HSCL_130.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_133",
+    "file_name": "2019-10-15_FeP_HSCL_133.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_134",
+    "file_name": "2019-10-15_FeP_HSCL_134.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_136",
+    "file_name": "2019-10-15_FeP_HSCL_136.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_137",
+    "file_name": "2019-10-15_FeP_HSCL_137.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_138",
+    "file_name": "2019-10-15_FeP_HSCL_138.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_139",
+    "file_name": "2019-10-15_FeP_HSCL_139.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_140",
+    "file_name": "2019-10-15_FeP_HSCL_140.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_143",
+    "file_name": "2019-10-15_FeP_HSCL_143.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_144",
+    "file_name": "2019-10-15_FeP_HSCL_144.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_145",
+    "file_name": "2019-10-15_FeP_HSCL_145.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 3,
+        "cols": 2,
+        "layers": 7,
+        "total_packages": 42
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_HSCL_148",
+    "file_name": "2019-10-15_FeP_HSCL_148.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 3,
+        "cols": 2,
+        "layers": 7,
+        "total_packages": 42
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_001",
+    "file_name": "2019-10-15_FeP_S8_001.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_003",
+    "file_name": "2019-10-15_FeP_S8_003.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_004",
+    "file_name": "2019-10-15_FeP_S8_004.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_005",
+    "file_name": "2019-10-15_FeP_S8_005.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_006",
+    "file_name": "2019-10-15_FeP_S8_006.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_007",
+    "file_name": "2019-10-15_FeP_S8_007.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_008",
+    "file_name": "2019-10-15_FeP_S8_008.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_010",
+    "file_name": "2019-10-15_FeP_S8_010.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_011",
+    "file_name": "2019-10-15_FeP_S8_011.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_012",
+    "file_name": "2019-10-15_FeP_S8_012.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_013",
+    "file_name": "2019-10-15_FeP_S8_013.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_015",
+    "file_name": "2019-10-15_FeP_S8_015.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_016",
+    "file_name": "2019-10-15_FeP_S8_016.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_017",
+    "file_name": "2019-10-15_FeP_S8_017.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_018",
+    "file_name": "2019-10-15_FeP_S8_018.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_019",
+    "file_name": "2019-10-15_FeP_S8_019.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_020",
+    "file_name": "2019-10-15_FeP_S8_020.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_021",
+    "file_name": "2019-10-15_FeP_S8_021.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_022",
+    "file_name": "2019-10-15_FeP_S8_022.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_023",
+    "file_name": "2019-10-15_FeP_S8_023.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_024",
+    "file_name": "2019-10-15_FeP_S8_024.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_025",
+    "file_name": "2019-10-15_FeP_S8_025.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_027",
+    "file_name": "2019-10-15_FeP_S8_027.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_028",
+    "file_name": "2019-10-15_FeP_S8_028.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_029",
+    "file_name": "2019-10-15_FeP_S8_029.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_030",
+    "file_name": "2019-10-15_FeP_S8_030.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_032",
+    "file_name": "2019-10-15_FeP_S8_032.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_033",
+    "file_name": "2019-10-15_FeP_S8_033.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_034",
+    "file_name": "2019-10-15_FeP_S8_034.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_035",
+    "file_name": "2019-10-15_FeP_S8_035.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_036",
+    "file_name": "2019-10-15_FeP_S8_036.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_037",
+    "file_name": "2019-10-15_FeP_S8_037.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_038",
+    "file_name": "2019-10-15_FeP_S8_038.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_041",
+    "file_name": "2019-10-15_FeP_S8_041.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_042",
+    "file_name": "2019-10-15_FeP_S8_042.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_043",
+    "file_name": "2019-10-15_FeP_S8_043.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_045",
+    "file_name": "2019-10-15_FeP_S8_045.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_046",
+    "file_name": "2019-10-15_FeP_S8_046.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_047",
+    "file_name": "2019-10-15_FeP_S8_047.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_049",
+    "file_name": "2019-10-15_FeP_S8_049.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_052",
+    "file_name": "2019-10-15_FeP_S8_052.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_053",
+    "file_name": "2019-10-15_FeP_S8_053.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_055",
+    "file_name": "2019-10-15_FeP_S8_055.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_056",
+    "file_name": "2019-10-15_FeP_S8_056.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_057",
+    "file_name": "2019-10-15_FeP_S8_057.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_058",
+    "file_name": "2019-10-15_FeP_S8_058.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_059",
+    "file_name": "2019-10-15_FeP_S8_059.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_060",
+    "file_name": "2019-10-15_FeP_S8_060.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_061",
+    "file_name": "2019-10-15_FeP_S8_061.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_062",
+    "file_name": "2019-10-15_FeP_S8_062.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_063",
+    "file_name": "2019-10-15_FeP_S8_063.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_064",
+    "file_name": "2019-10-15_FeP_S8_064.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_065",
+    "file_name": "2019-10-15_FeP_S8_065.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_066",
+    "file_name": "2019-10-15_FeP_S8_066.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_067",
+    "file_name": "2019-10-15_FeP_S8_067.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_068",
+    "file_name": "2019-10-15_FeP_S8_068.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_069",
+    "file_name": "2019-10-15_FeP_S8_069.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_070",
+    "file_name": "2019-10-15_FeP_S8_070.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_071",
+    "file_name": "2019-10-15_FeP_S8_071.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_073",
+    "file_name": "2019-10-15_FeP_S8_073.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_074",
+    "file_name": "2019-10-15_FeP_S8_074.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_075",
+    "file_name": "2019-10-15_FeP_S8_075.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_076",
+    "file_name": "2019-10-15_FeP_S8_076.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_077",
+    "file_name": "2019-10-15_FeP_S8_077.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_078",
+    "file_name": "2019-10-15_FeP_S8_078.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_080",
+    "file_name": "2019-10-15_FeP_S8_080.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_081",
+    "file_name": "2019-10-15_FeP_S8_081.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_082",
+    "file_name": "2019-10-15_FeP_S8_082.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 4,
+        "total_packages": 32
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_083",
+    "file_name": "2019-10-15_FeP_S8_083.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_084",
+    "file_name": "2019-10-15_FeP_S8_084.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_085",
+    "file_name": "2019-10-15_FeP_S8_085.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_087",
+    "file_name": "2019-10-15_FeP_S8_087.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_088",
+    "file_name": "2019-10-15_FeP_S8_088.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_089",
+    "file_name": "2019-10-15_FeP_S8_089.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_092",
+    "file_name": "2019-10-15_FeP_S8_092.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_093",
+    "file_name": "2019-10-15_FeP_S8_093.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_094",
+    "file_name": "2019-10-15_FeP_S8_094.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_095",
+    "file_name": "2019-10-15_FeP_S8_095.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_096",
+    "file_name": "2019-10-15_FeP_S8_096.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 3,
+        "total_packages": 24
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_097",
+    "file_name": "2019-10-15_FeP_S8_097.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_098",
+    "file_name": "2019-10-15_FeP_S8_098.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_099",
+    "file_name": "2019-10-15_FeP_S8_099.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_100",
+    "file_name": "2019-10-15_FeP_S8_100.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_101",
+    "file_name": "2019-10-15_FeP_S8_101.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_102",
+    "file_name": "2019-10-15_FeP_S8_102.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_103",
+    "file_name": "2019-10-15_FeP_S8_103.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_104",
+    "file_name": "2019-10-15_FeP_S8_104.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_105",
+    "file_name": "2019-10-15_FeP_S8_105.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_106",
+    "file_name": "2019-10-15_FeP_S8_106.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_107",
+    "file_name": "2019-10-15_FeP_S8_107.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_108",
+    "file_name": "2019-10-15_FeP_S8_108.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_109",
+    "file_name": "2019-10-15_FeP_S8_109.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_110",
+    "file_name": "2019-10-15_FeP_S8_110.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_111",
+    "file_name": "2019-10-15_FeP_S8_111.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_112",
+    "file_name": "2019-10-15_FeP_S8_112.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_113",
+    "file_name": "2019-10-15_FeP_S8_113.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_115",
+    "file_name": "2019-10-15_FeP_S8_115.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_116",
+    "file_name": "2019-10-15_FeP_S8_116.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_117",
+    "file_name": "2019-10-15_FeP_S8_117.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_118",
+    "file_name": "2019-10-15_FeP_S8_118.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_119",
+    "file_name": "2019-10-15_FeP_S8_119.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_120",
+    "file_name": "2019-10-15_FeP_S8_120.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_122",
+    "file_name": "2019-10-15_FeP_S8_122.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_123",
+    "file_name": "2019-10-15_FeP_S8_123.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_124",
+    "file_name": "2019-10-15_FeP_S8_124.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_125",
+    "file_name": "2019-10-15_FeP_S8_125.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_126",
+    "file_name": "2019-10-15_FeP_S8_126.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_128",
+    "file_name": "2019-10-15_FeP_S8_128.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_129",
+    "file_name": "2019-10-15_FeP_S8_129.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_130",
+    "file_name": "2019-10-15_FeP_S8_130.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_131",
+    "file_name": "2019-10-15_FeP_S8_131.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_154",
+    "file_name": "2019-10-15_FeP_S8_154.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_155",
+    "file_name": "2019-10-15_FeP_S8_155.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_156",
+    "file_name": "2019-10-15_FeP_S8_156.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_157",
+    "file_name": "2019-10-15_FeP_S8_157.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_158",
+    "file_name": "2019-10-15_FeP_S8_158.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_159",
+    "file_name": "2019-10-15_FeP_S8_159.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_160",
+    "file_name": "2019-10-15_FeP_S8_160.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_161",
+    "file_name": "2019-10-15_FeP_S8_161.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_162",
+    "file_name": "2019-10-15_FeP_S8_162.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_164",
+    "file_name": "2019-10-15_FeP_S8_164.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_165",
+    "file_name": "2019-10-15_FeP_S8_165.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_166",
+    "file_name": "2019-10-15_FeP_S8_166.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_167",
+    "file_name": "2019-10-15_FeP_S8_167.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_169",
+    "file_name": "2019-10-15_FeP_S8_169.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_170",
+    "file_name": "2019-10-15_FeP_S8_170.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_171",
+    "file_name": "2019-10-15_FeP_S8_171.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_172",
+    "file_name": "2019-10-15_FeP_S8_172.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_173",
+    "file_name": "2019-10-15_FeP_S8_173.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_174",
+    "file_name": "2019-10-15_FeP_S8_174.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_175",
+    "file_name": "2019-10-15_FeP_S8_175.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_177",
+    "file_name": "2019-10-15_FeP_S8_177.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_178",
+    "file_name": "2019-10-15_FeP_S8_178.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 96
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_180",
+    "file_name": "2019-10-15_FeP_S8_180.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_181",
+    "file_name": "2019-10-15_FeP_S8_181.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_182",
+    "file_name": "2019-10-15_FeP_S8_182.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_183",
+    "file_name": "2019-10-15_FeP_S8_183.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 2,
+        "total_packages": 16
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_185",
+    "file_name": "2019-10-15_FeP_S8_185.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_186",
+    "file_name": "2019-10-15_FeP_S8_186.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_187",
+    "file_name": "2019-10-15_FeP_S8_187.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_191",
+    "file_name": "2019-10-15_FeP_S8_191.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_192",
+    "file_name": "2019-10-15_FeP_S8_192.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_193",
+    "file_name": "2019-10-15_FeP_S8_193.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_194",
+    "file_name": "2019-10-15_FeP_S8_194.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_196",
+    "file_name": "2019-10-15_FeP_S8_196.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_197",
+    "file_name": "2019-10-15_FeP_S8_197.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_198",
+    "file_name": "2019-10-15_FeP_S8_198.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_199",
+    "file_name": "2019-10-15_FeP_S8_199.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_200",
+    "file_name": "2019-10-15_FeP_S8_200.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_201",
+    "file_name": "2019-10-15_FeP_S8_201.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_202",
+    "file_name": "2019-10-15_FeP_S8_202.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_203",
+    "file_name": "2019-10-15_FeP_S8_203.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_204",
+    "file_name": "2019-10-15_FeP_S8_204.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_205",
+    "file_name": "2019-10-15_FeP_S8_205.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 10,
+        "total_packages": 40
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_206",
+    "file_name": "2019-10-15_FeP_S8_206.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_207",
+    "file_name": "2019-10-15_FeP_S8_207.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_208",
+    "file_name": "2019-10-15_FeP_S8_208.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_209",
+    "file_name": "2019-10-15_FeP_S8_209.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_210",
+    "file_name": "2019-10-15_FeP_S8_210.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_211",
+    "file_name": "2019-10-15_FeP_S8_211.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_213",
+    "file_name": "2019-10-15_FeP_S8_213.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_215",
+    "file_name": "2019-10-15_FeP_S8_215.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_217",
+    "file_name": "2019-10-15_FeP_S8_217.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_218",
+    "file_name": "2019-10-15_FeP_S8_218.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_219",
+    "file_name": "2019-10-15_FeP_S8_219.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_220",
+    "file_name": "2019-10-15_FeP_S8_220.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_221",
+    "file_name": "2019-10-15_FeP_S8_221.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_222",
+    "file_name": "2019-10-15_FeP_S8_222.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 2,
+        "layers": 9,
+        "total_packages": 36
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_226",
+    "file_name": "2019-10-15_FeP_S8_226.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 2,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_227",
+    "file_name": "2019-10-15_FeP_S8_227.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 1,
+        "rows": 4,
+        "cols": 4,
+        "layers": 2,
+        "total_packages": 32
+      },
+      {
+        "hu_index": 2,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_231",
+    "file_name": "2019-10-15_FeP_S8_231.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_232",
+    "file_name": "2019-10-15_FeP_S8_232.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 6,
+        "total_packages": 48
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_233",
+    "file_name": "2019-10-15_FeP_S8_233.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_234",
+    "file_name": "2019-10-15_FeP_S8_234.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_235",
+    "file_name": "2019-10-15_FeP_S8_235.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_236",
+    "file_name": "2019-10-15_FeP_S8_236.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_237",
+    "file_name": "2019-10-15_FeP_S8_237.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_238",
+    "file_name": "2019-10-15_FeP_S8_238.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_239",
+    "file_name": "2019-10-15_FeP_S8_239.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_240",
+    "file_name": "2019-10-15_FeP_S8_240.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_241",
+    "file_name": "2019-10-15_FeP_S8_241.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_242",
+    "file_name": "2019-10-15_FeP_S8_242.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_243",
+    "file_name": "2019-10-15_FeP_S8_243.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_244",
+    "file_name": "2019-10-15_FeP_S8_244.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_245",
+    "file_name": "2019-10-15_FeP_S8_245.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_246",
+    "file_name": "2019-10-15_FeP_S8_246.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_247",
+    "file_name": "2019-10-15_FeP_S8_247.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_249",
+    "file_name": "2019-10-15_FeP_S8_249.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_251",
+    "file_name": "2019-10-15_FeP_S8_251.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_252",
+    "file_name": "2019-10-15_FeP_S8_252.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_253",
+    "file_name": "2019-10-15_FeP_S8_253.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_254",
+    "file_name": "2019-10-15_FeP_S8_254.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_255",
+    "file_name": "2019-10-15_FeP_S8_255.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_256",
+    "file_name": "2019-10-15_FeP_S8_256.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_257",
+    "file_name": "2019-10-15_FeP_S8_257.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_258",
+    "file_name": "2019-10-15_FeP_S8_258.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_259",
+    "file_name": "2019-10-15_FeP_S8_259.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_260",
+    "file_name": "2019-10-15_FeP_S8_260.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_261",
+    "file_name": "2019-10-15_FeP_S8_261.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_265",
+    "file_name": "2019-10-15_FeP_S8_265.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_266",
+    "file_name": "2019-10-15_FeP_S8_266.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_267",
+    "file_name": "2019-10-15_FeP_S8_267.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_268",
+    "file_name": "2019-10-15_FeP_S8_268.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_270",
+    "file_name": "2019-10-15_FeP_S8_270.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_271",
+    "file_name": "2019-10-15_FeP_S8_271.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_272",
+    "file_name": "2019-10-15_FeP_S8_272.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_273",
+    "file_name": "2019-10-15_FeP_S8_273.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_274",
+    "file_name": "2019-10-15_FeP_S8_274.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_277",
+    "file_name": "2019-10-15_FeP_S8_277.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_278",
+    "file_name": "2019-10-15_FeP_S8_278.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_281",
+    "file_name": "2019-10-15_FeP_S8_281.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_282",
+    "file_name": "2019-10-15_FeP_S8_282.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_283",
+    "file_name": "2019-10-15_FeP_S8_283.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_285",
+    "file_name": "2019-10-15_FeP_S8_285.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_286",
+    "file_name": "2019-10-15_FeP_S8_286.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_317",
+    "file_name": "2019-10-15_FeP_S8_317.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_318",
+    "file_name": "2019-10-15_FeP_S8_318.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_319",
+    "file_name": "2019-10-15_FeP_S8_319.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_320",
+    "file_name": "2019-10-15_FeP_S8_320.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_321",
+    "file_name": "2019-10-15_FeP_S8_321.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_322",
+    "file_name": "2019-10-15_FeP_S8_322.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_323",
+    "file_name": "2019-10-15_FeP_S8_323.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_324",
+    "file_name": "2019-10-15_FeP_S8_324.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_326",
+    "file_name": "2019-10-15_FeP_S8_326.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_327",
+    "file_name": "2019-10-15_FeP_S8_327.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_328",
+    "file_name": "2019-10-15_FeP_S8_328.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_329",
+    "file_name": "2019-10-15_FeP_S8_329.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_330",
+    "file_name": "2019-10-15_FeP_S8_330.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_332",
+    "file_name": "2019-10-15_FeP_S8_332.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_333",
+    "file_name": "2019-10-15_FeP_S8_333.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_334",
+    "file_name": "2019-10-15_FeP_S8_334.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_335",
+    "file_name": "2019-10-15_FeP_S8_335.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_336",
+    "file_name": "2019-10-15_FeP_S8_336.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_337",
+    "file_name": "2019-10-15_FeP_S8_337.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_338",
+    "file_name": "2019-10-15_FeP_S8_338.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_339",
+    "file_name": "2019-10-15_FeP_S8_339.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_340",
+    "file_name": "2019-10-15_FeP_S8_340.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_341",
+    "file_name": "2019-10-15_FeP_S8_341.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_342",
+    "file_name": "2019-10-15_FeP_S8_342.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_343",
+    "file_name": "2019-10-15_FeP_S8_343.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_344",
+    "file_name": "2019-10-15_FeP_S8_344.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_345",
+    "file_name": "2019-10-15_FeP_S8_345.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_346",
+    "file_name": "2019-10-15_FeP_S8_346.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_347",
+    "file_name": "2019-10-15_FeP_S8_347.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_348",
+    "file_name": "2019-10-15_FeP_S8_348.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_349",
+    "file_name": "2019-10-15_FeP_S8_349.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 4,
+        "cols": 2,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_351",
+    "file_name": "2019-10-15_FeP_S8_351.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_352",
+    "file_name": "2019-10-15_FeP_S8_352.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_354",
+    "file_name": "2019-10-15_FeP_S8_354.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_355",
+    "file_name": "2019-10-15_FeP_S8_355.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_356",
+    "file_name": "2019-10-15_FeP_S8_356.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  },
+  {
+    "image_id": "2019-10-15_FeP_S8_357",
+    "file_name": "2019-10-15_FeP_S8_357.jpg",
+    "handling_units": [
+      {
+        "hu_index": 0,
+        "rows": 2,
+        "cols": 4,
+        "layers": 1,
+        "total_packages": 8
+      }
+    ]
+  }
+]

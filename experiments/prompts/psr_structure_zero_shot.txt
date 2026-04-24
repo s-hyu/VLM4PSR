@@ -1,0 +1,19 @@
+You are given an image of a single palletized transport unit (one cropped handling unit).
+Your task is to estimate the packaging structure.
+
+Definitions:
+- rows: number of packages along the pallet width (left-to-right).
+- cols: number of packages along the pallet depth (front-to-back). cols <= 2.
+- layers: number of vertical stacked layers (height direction).
+- total_packages = rows * cols * layers.
+
+If the layers are not clearly visible, make a best estimate based on any visible stacking cues
+(e.g., seams, edges, repeated texture bands, height of the stack).
+
+Return ONLY a valid JSON object with keys:
+- rows (int)
+- cols (int)
+- layers (int)
+- total_packages (int)
+
+No explanations. No markdown. Only JSON.

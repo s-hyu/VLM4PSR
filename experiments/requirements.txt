@@ -1,0 +1,7 @@
+pillow
+torch
+transformers
+huggingface_hub
+
+# Optional (Gemini runner)
+google-genai

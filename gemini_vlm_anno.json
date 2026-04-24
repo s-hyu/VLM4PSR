@@ -1,0 +1,26 @@
+[
+  {
+    "image_id": "2019-05-14_FeP_Huawei_01_crop_01.jpg",
+    "package_type": "unit",
+    "rows": 4,
+    "cols": 2,
+    "layers": 3,
+    "num_packages": 24
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_02_crop_01.jpg",
+    "package_type": "unit",
+    "rows": 4,
+    "cols": 2,
+    "layers": 3,
+    "num_packages": 24
+  },
+  {
+    "image_id": "2019-05-14_FeP_Huawei_03_crop_01.jpg",
+    "package_type": "unit",
+    "rows": 4,
+    "cols": 2,
+    "layers": 3,
+    "num_packages": 24
+  }
+]
