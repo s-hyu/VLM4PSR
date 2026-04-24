@@ -7,13 +7,13 @@ This folder provides a small, reproducible pipeline for:
 
 ### Data assumptions (this repo)
 - Images: `psr_v2/cropped_images/images/*.jpg`
-- Ground truth structure (derived from annotations): `cropped_images_structure_Training.json` and `cropped_images_structure_Validation.json`
+- Ground truth structure (derived from annotations): `data/json/cropped_images_structure_Training.json` and `data/json/cropped_images_structure_Validation.json`
 
 If you want to (re)generate GT from COCO annotations (also supports evaluation split):
 ```powershell
 python experiments\make_gt_from_coco.py `
   --coco psr_v2\cropped_images\annotations\annotations_base_evaluation.json `
-  --out cropped_images_structure_Evaluation.json
+  --out data\json\cropped_images_structure_Evaluation.json
 ```
 
 Ground truth schema (per image):
@@ -25,7 +25,7 @@ Ground truth schema (per image):
 Example: evaluate the sample Qwen output shipped in this repo.
 ```powershell
 python experiments\evaluate.py `
-  --gt cropped_images_structure_Validation.json `
+  --gt data\json\cropped_images_structure_Validation.json `
   --pred qwen3_output\qwen_outputs.json `
   --out-dir runs\qwen_sample_eval
 ```
@@ -36,7 +36,7 @@ Zero-shot:
 python experiments\run_hf_vlm.py `
   --model Qwen/Qwen3-VL-2B-Instruct `
   --image-dir psr_v2\cropped_images\images `
-  --gt-list cropped_images_structure_Validation.json `
+  --gt-list data\json\cropped_images_structure_Validation.json `
   --prompt-file experiments\prompts\psr_structure_zero_shot.txt `
   --out runs\qwen3vl_zero_shot.json
 ```
@@ -44,7 +44,7 @@ python experiments\run_hf_vlm.py `
 Few-shot (K exemplars, loaded from GT + images):
 ```powershell
 python experiments\make_shots.py `
-  --gt cropped_images_structure_Training.json `
+  --gt data\json\cropped_images_structure_Training.json `
   --image-dir psr_v2\cropped_images\images `
   --k 8 `
   --seed 42 `
@@ -61,7 +61,7 @@ python experiments\run_hf_vlm.py `
 ### 3) Evaluate + collect metrics for a run
 ```powershell
 python experiments\evaluate.py `
-  --gt cropped_images_structure_Validation.json `
+  --gt data\json\cropped_images_structure_Validation.json `
   --pred runs\qwen3vl_few_shot_k8.json `
   --out-dir runs\qwen3vl_few_shot_k8_eval
 ```

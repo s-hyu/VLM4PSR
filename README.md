@@ -10,7 +10,7 @@ VLM4PSR is a visual-language-model pipeline for PSR pallet structure recognition
 
 - `VLM_scripts/`: core inference scripts (few-shot, RAG, split-and-merge, Gemini, etc.)
 - `experiments/`: reproducible evaluation/analysis pipeline and prompts
-- `cropped_images_structure_*.json`, `full_images_structure_*.json`: structure GT/index files
+- `data/json/`: structure GT/index JSON files and additional annotation JSON
 - `docs/images/`: lightweight figures used by this README
 
 ## Metrics Comparison
@@ -18,6 +18,17 @@ VLM4PSR is a visual-language-model pipeline for PSR pallet structure recognition
 The following figure shows component-wise and structure accuracy across several model settings:
 
 ![Component-wise and Structure Accuracy](docs/images/metrics.png)
+
+## Example (viz_cropped)
+
+Input image (`viz_cropped`):
+
+![viz_cropped](docs/images/viz_cropped.png)
+
+Ground truth:
+- rows: `4`
+- cols: `2`
+- layers: `3`
 
 ## Quick Start
 

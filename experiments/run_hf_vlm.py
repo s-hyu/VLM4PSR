@@ -94,7 +94,7 @@ def main() -> int:
     ap.add_argument(
         "--gt-list",
         default=None,
-        help="Optional GT structure JSON; if set, only run images from this list (e.g. cropped_images_structure_Validation.json).",
+        help="Optional GT structure JSON; if set, only run images from this list (e.g. data/json/cropped_images_structure_Validation.json).",
     )
     ap.add_argument("--out", required=True, help="Output predictions JSON")
     ap.add_argument("--max-new-tokens", type=int, default=256)

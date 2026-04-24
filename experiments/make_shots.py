@@ -16,7 +16,7 @@ from experiments.schema import normalize_image_id
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gt", required=True, help="cropped_images_structure_Training.json")
+    ap.add_argument("--gt", required=True, help="data/json/cropped_images_structure_Training.json")
     ap.add_argument("--image-dir", required=True, help="psr_v2/cropped_images/images")
     ap.add_argument("--k", type=int, required=True, help="number of exemplars")
     ap.add_argument("--seed", type=int, default=0)

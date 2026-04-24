@@ -7,7 +7,7 @@ import cv2
 
 def main() -> None:
     project_root = Path(__file__).resolve().parents[1]
-    json_path = project_root / "cropped_images_structure_Evaluation.json"
+    json_path = project_root / "data" / "json" / "cropped_images_structure_Evaluation.json"
     src_dir = project_root / "psr_v2" / "cropped_images" / "images"
     dst_dir = project_root / "psr_v2" / "cropped_images" / "halves"
     preview_dir = project_root / "psr_v2" / "cropped_images" / "halves_preview"

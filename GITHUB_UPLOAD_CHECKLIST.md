@@ -18,11 +18,11 @@
   - `experiments/prompts/psr_structure_zero_shot.txt`
   - `experiments/requirements.txt`
 - 结构标注/索引（小体积 JSON，可用于复现实验）
-  - `cropped_images_structure_*.json`
-  - `full_images_structure_*.json`
+  - `data/json/cropped_images_structure_*.json`
+  - `data/json/full_images_structure_*.json`
 - 如你希望保留历史结果对比，可上传：
   - `vlm_anno/*.json`
-  - `gemini_vlm_anno.json`
+  - `data/json/gemini_vlm_anno.json`
 
 ## 不建议上传（本次重点排除）
 - 全量图片数据（非常大）

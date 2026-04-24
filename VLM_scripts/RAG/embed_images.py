@@ -11,8 +11,8 @@ def main() -> None:
     project_root = Path(__file__).resolve().parents[2]
     train_dir = project_root / "psr_v2" / "cropped_images" / "train_images"
     val_dir = project_root / "psr_v2" / "cropped_images" / "validate_images"
-    train_json = project_root / "cropped_images_structure_Training.json"
-    val_json = project_root / "cropped_images_structure_Validation.json"
+    train_json = project_root / "data" / "json" / "cropped_images_structure_Training.json"
+    val_json = project_root / "data" / "json" / "cropped_images_structure_Validation.json"
     out_dir = Path(__file__).resolve().parent
     out_path = out_dir / "images_embedings.npz"
     if not train_dir.is_dir():

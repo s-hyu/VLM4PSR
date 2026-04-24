@@ -250,7 +250,7 @@ def main() -> None:
     project_root = Path(__file__).resolve().parents[2]
     image_dir = project_root / "psr_v2" / "cropped_images" / "evaluate_images"
     embeddings_path = Path(__file__).resolve().parent / "images_embedings.npz"
-    gt_json = project_root / "cropped_images_structure_Training+Validation.json"
+    gt_json = project_root / "data" / "json" / "cropped_images_structure_Training+Validation.json"
     out_path = project_root / "vlm_anno" / "RAG_qwen_outputs.json"
     log_path = project_root / "vlm_anno" / "RAG_qwen_top3_log.json"
 
